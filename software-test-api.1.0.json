@@ -53,76 +53,62 @@
                 "content": {
                   "application/json": {
                     "examples": {
-                      "everything": {
+                      "min": {
+                        "summary": "minimum request",
                         "value": {
+                          "array": [],
                           "bool": true,
-                          "clientId": "YR927593C",
-                          "float": 6,
                           "int": 1,
-                          "knownFact": "SW1A 0AA",
-                          "list": [
-                            [
-                              [],
-                              {},
-                              null,
-                              true,
-                              4.4,
-                              3,
-                              "string-in-array"
-                            ],
-                            {
-                              "bool": false,
-                              "float": 6.2,
-                              "int": 2,
-                              "list": [],
-                              "null": null,
-                              "object": {},
-                              "str": "val1"
-                            },
-                            null,
-                            true,
-                            4.4,
-                            3,
-                            "string-in-array"
-                          ],
-                          "null": null,
-                          "object": {
-                            "bool": false,
-                            "float": 4,
-                            "int": 1,
-                            "list": [
-                              [],
-                              {},
-                              null,
-                              true,
-                              4.4,
-                              3,
-                              "string-in-array"
-                            ],
-                            "null": null,
-                            "object": {
-                              "bool": false,
-                              "float": 6.2,
-                              "int": 2,
-                              "list": [],
-                              "null": null,
-                              "object": {},
-                              "str": "val1"
-                            },
-                            "str": "val1"
-                          },
-                          "service": "MTD-IT",
-                          "str": "ni"
+                          "nullablearray": null,
+                          "nullablebool": null,
+                          "nullableint": null,
+                          "nullablenumber": null,
+                          "nullableobject": null,
+                          "nullablestr": null,
+                          "number": 1.1,
+                          "object": {},
+                          "str": "text"
                         }
                       },
-                      "list": {
+                      "minopt": {
+                        "summary": "Minimum request with optional fields",
                         "value": {
+                          "array": [],
                           "bool": true,
-                          "clientId": "YR927593C",
-                          "float": 6.3,
                           "int": 1,
-                          "knownFact": "SW1A 0AA",
-                          "list": [
+                          "nullablearray": null,
+                          "nullablebool": null,
+                          "nullableint": null,
+                          "nullablenumber": null,
+                          "nullableobject": null,
+                          "nullablestr": null,
+                          "number": 1.1,
+                          "object": {},
+                          "optarray": [],
+                          "optbool": true,
+                          "optint": 1,
+                          "optnullablearray": null,
+                          "optnullablebool": null,
+                          "optnullableint": null,
+                          "optnullablenumber": null,
+                          "optnullableobject": null,
+                          "optnullablestr": null,
+                          "optnumber": 1.1,
+                          "optobject": {},
+                          "optstr": "text",
+                          "str": "text"
+                        }
+                      },
+                      "object": {
+                        "summary": "Full request with additional optional items in optobject and optarray",
+                        "value": {
+                          "array": [
+                            "item1",
+                            "item2"
+                          ],
+                          "bool": true,
+                          "int": 1,
+                          "newarray": [
                             [],
                             {},
                             null,
@@ -131,29 +117,11 @@
                             3,
                             "string-in-array"
                           ],
-                          "null": null,
-                          "object": {},
-                          "service": "MTD-IT",
-                          "str": "ni"
-                        }
-                      },
-                      "mtdItMain": {
-                        "summary": "MTD-IT main agent",
-                        "value": {
-                          "clientId": "AB123456A",
-                          "knownFact": "AA1 1AA",
-                          "service": "MTD-IT"
-                        }
-                      },
-                      "object": {
-                        "value": {
-                          "bool": true,
-                          "clientId": "YR927593C",
-                          "float": 6.1,
-                          "int": 1,
-                          "knownFact": "SW1A 0AA",
-                          "null": null,
-                          "object": {
+                          "newbool": true,
+                          "newint": 1,
+                          "newnull": null,
+                          "newnumber": 1.1,
+                          "newobject": {
                             "bool": false,
                             "float": 6.2,
                             "int": 2,
@@ -162,48 +130,211 @@
                             "object": {},
                             "str": "val1"
                           },
-                          "service": "MTD-IT",
-                          "str": "ni"
+                          "newstr": "text",
+                          "nullablearray": [
+                            "item1",
+                            "item2"
+                          ],
+                          "nullablebool": true,
+                          "nullableint": 1,
+                          "nullablenumber": 1.1,
+                          "nullableobject": {
+                            "str": "text"
+                          },
+                          "nullablestr": "txt",
+                          "number": 1.1,
+                          "object": {
+                            "str": "text"
+                          },
+                          "optarray": [
+                            "item3",
+                            "item4"
+                          ],
+                          "optbool": true,
+                          "optint": 1,
+                          "optnullablearray": [
+                            "item5",
+                            "item6"
+                          ],
+                          "optnullablebool": true,
+                          "optnullableint": 1,
+                          "optnullablenumber": 1.1,
+                          "optnullableobject": {
+                            "str": "val1"
+                          },
+                          "optnullablestr": "txt",
+                          "optnumber": 1.1,
+                          "optobject": {
+                            "str": "val1"
+                          },
+                          "optstr": "text",
+                          "str": "text"
                         }
                       }
                     },
                     "schema": {
-                      "title": "MTD-IT invitation",
+                      "title": "Generic request",
                       "type": "object",
                       "required": [
-                        "service",
-                        "clientId",
-                        "knownFact"
+                        "str",
+                        "nullablestr",
+                        "int",
+                        "nullableint",
+                        "number",
+                        "nullablenumber",
+                        "bool",
+                        "nullablebool",
+                        "object",
+                        "nullableobject",
+                        "array",
+                        "nullablearray"
                       ],
                       "properties": {
-                        "service": {
+                        "str": {
                           "type": "string",
-                          "enum": [
-                            "MTD-IT"
-                          ]
+                          "example": "strtxt"
                         },
-                        "clientId": {
+                        "nullablestr": {
                           "type": "string",
-                          "description": "The client's National Insurance number.",
-                          "pattern": "^[ABCEGHJKLMNOPRSTWXYZ][ABCEGHJKLMNPRSTWXYZ] ?[0-9]{2} ?[0-9]{2} ?[0-9]{2} ?[A-D]$",
-                          "example": "AB123456A"
+                          "example": "nulstrtxt",
+                          "nullable": true
                         },
-                        "knownFact": {
-                          "description": "A UK postcode or a two-letter ISO country code.",
-                          "oneOf": [
-                            {
+                        "int": {
+                          "type": "integer",
+                          "example": 1
+                        },
+                        "nullableint": {
+                          "type": "integer",
+                          "example": 2,
+                          "nullable": true
+                        },
+                        "number": {
+                          "type": "number",
+                          "example": 3
+                        },
+                        "nullablenumber": {
+                          "type": "number",
+                          "example": 4,
+                          "nullable": true
+                        },
+                        "bool": {
+                          "type": "boolean",
+                          "example": true
+                        },
+                        "nullablebool": {
+                          "type": "boolean",
+                          "example": false,
+                          "nullable": true
+                        },
+                        "object": {
+                          "properties": {
+                            "str": {
                               "type": "string",
-                              "title": "UK postcode",
-                              "pattern": "^[A-Z]{1,2}[0-9][0-9A-Z]?\\s?[0-9][A-Z]{2}$|^BFPO\\s?[0-9]{1,5}$",
-                              "example": "AA1 1AA"
-                            },
-                            {
-                              "type": "string",
-                              "title": "ISO country code",
-                              "pattern": "^[A-Z]{2}$",
-                              "example": "FR"
+                              "example": "objstrtxt"
                             }
-                          ]
+                          },
+                          "additionalProperties": false
+                        },
+                        "nullableobject": {
+                          "type": "object",
+                          "properties": {
+                            "str": {
+                              "type": "string",
+                              "example": "nulobjstrtxt"
+                            }
+                          },
+                          "additionalProperties": false,
+                          "nullable": true
+                        },
+                        "array": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "example": "arrstrtxt",
+                            "nullable": true
+                          }
+                        },
+                        "nullablearray": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "example": "nularrstrtxt",
+                            "nullable": true
+                          },
+                          "nullable": true
+                        },
+                        "optstr": {
+                          "type": "string",
+                          "example": "optstrtxt"
+                        },
+                        "optnullablestr": {
+                          "type": "string",
+                          "example": "optnulstrtxt",
+                          "nullable": true
+                        },
+                        "optint": {
+                          "type": "integer",
+                          "example": 11
+                        },
+                        "optnullableint": {
+                          "type": "integer",
+                          "example": 12,
+                          "nullable": true
+                        },
+                        "optnumber": {
+                          "type": "number",
+                          "example": 13
+                        },
+                        "optnullablenumber": {
+                          "type": "number",
+                          "example": 14,
+                          "nullable": true
+                        },
+                        "optbool": {
+                          "type": "boolean",
+                          "example": true
+                        },
+                        "optnullablebool": {
+                          "type": "boolean",
+                          "example": false,
+                          "nullable": true
+                        },
+                        "optobject": {
+                          "properties": {
+                            "str": {
+                              "type": "string",
+                              "example": "optobjstrtxt"
+                            }
+                          },
+                          "additionalProperties": false
+                        },
+                        "optnullableobject": {
+                          "type": "object",
+                          "properties": {
+                            "str": {
+                              "type": "string",
+                              "example": "optnulobjstrtxt"
+                            }
+                          },
+                          "additionalProperties": false,
+                          "nullable": true
+                        },
+                        "optarray": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "example": "optarrstrtxt",
+                            "nullable": true
+                          }
+                        },
+                        "optnullablearray": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "example": "optnularrstrtxt",
+                            "nullable": true
+                          },
+                          "nullable": true
                         }
                       }
                     }
@@ -216,42 +347,168 @@
                   "content": {
                     "application/json": {
                       "schema": {
-                        "title": "MTD-IT invitation",
+                        "title": "Generic request",
                         "type": "object",
                         "required": [
-                          "service",
-                          "clientId",
-                          "knownFact"
+                          "str",
+                          "nullablestr",
+                          "int",
+                          "nullableint",
+                          "number",
+                          "nullablenumber",
+                          "bool",
+                          "nullablebool",
+                          "object",
+                          "nullableobject",
+                          "array",
+                          "nullablearray"
                         ],
                         "properties": {
-                          "service": {
+                          "str": {
                             "type": "string",
-                            "enum": [
-                              "MTD-IT"
-                            ]
+                            "example": "strtxt"
                           },
-                          "clientId": {
+                          "nullablestr": {
                             "type": "string",
-                            "description": "The client's National Insurance number.",
-                            "pattern": "^[ABCEGHJKLMNOPRSTWXYZ][ABCEGHJKLMNPRSTWXYZ] ?[0-9]{2} ?[0-9]{2} ?[0-9]{2} ?[A-D]$",
-                            "example": "AB123456A"
+                            "example": "nulstrtxt",
+                            "nullable": true
                           },
-                          "knownFact": {
-                            "description": "A UK postcode or a two-letter ISO country code.",
-                            "oneOf": [
-                              {
+                          "int": {
+                            "type": "integer",
+                            "example": 1
+                          },
+                          "nullableint": {
+                            "type": "integer",
+                            "example": 2,
+                            "nullable": true
+                          },
+                          "number": {
+                            "type": "number",
+                            "example": 3
+                          },
+                          "nullablenumber": {
+                            "type": "number",
+                            "example": 4,
+                            "nullable": true
+                          },
+                          "bool": {
+                            "type": "boolean",
+                            "example": true
+                          },
+                          "nullablebool": {
+                            "type": "boolean",
+                            "example": false,
+                            "nullable": true
+                          },
+                          "object": {
+                            "properties": {
+                              "str": {
                                 "type": "string",
-                                "title": "UK postcode",
-                                "pattern": "^[A-Z]{1,2}[0-9][0-9A-Z]?\\s?[0-9][A-Z]{2}$|^BFPO\\s?[0-9]{1,5}$",
-                                "example": "AA1 1AA"
-                              },
-                              {
-                                "type": "string",
-                                "title": "ISO country code",
-                                "pattern": "^[A-Z]{2}$",
-                                "example": "FR"
+                                "example": "objstrtxt"
                               }
-                            ]
+                            },
+                            "additionalProperties": false
+                          },
+                          "nullableobject": {
+                            "type": "object",
+                            "properties": {
+                              "str": {
+                                "type": "string",
+                                "example": "nulobjstrtxt"
+                              }
+                            },
+                            "additionalProperties": false,
+                            "nullable": true
+                          },
+                          "array": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "example": "arrstrtxt",
+                              "nullable": true
+                            }
+                          },
+                          "nullablearray": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "example": "nularrstrtxt",
+                              "nullable": true
+                            },
+                            "nullable": true
+                          },
+                          "optstr": {
+                            "type": "string",
+                            "example": "optstrtxt"
+                          },
+                          "optnullablestr": {
+                            "type": "string",
+                            "example": "optnulstrtxt",
+                            "nullable": true
+                          },
+                          "optint": {
+                            "type": "integer",
+                            "example": 11
+                          },
+                          "optnullableint": {
+                            "type": "integer",
+                            "example": 12,
+                            "nullable": true
+                          },
+                          "optnumber": {
+                            "type": "number",
+                            "example": 13
+                          },
+                          "optnullablenumber": {
+                            "type": "number",
+                            "example": 14,
+                            "nullable": true
+                          },
+                          "optbool": {
+                            "type": "boolean",
+                            "example": true
+                          },
+                          "optnullablebool": {
+                            "type": "boolean",
+                            "example": false,
+                            "nullable": true
+                          },
+                          "optobject": {
+                            "properties": {
+                              "str": {
+                                "type": "string",
+                                "example": "optobjstrtxt"
+                              }
+                            },
+                            "additionalProperties": false
+                          },
+                          "optnullableobject": {
+                            "type": "object",
+                            "properties": {
+                              "str": {
+                                "type": "string",
+                                "example": "optnulobjstrtxt"
+                              }
+                            },
+                            "additionalProperties": false,
+                            "nullable": true
+                          },
+                          "optarray": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "example": "optarrstrtxt",
+                              "nullable": true
+                            }
+                          },
+                          "optnullablearray": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "example": "optnularrstrtxt",
+                              "nullable": true
+                            },
+                            "nullable": true
                           }
                         }
                       }
