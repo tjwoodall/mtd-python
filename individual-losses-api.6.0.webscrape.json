@@ -176,7 +176,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "201": {
@@ -2476,7 +2477,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -3142,7 +3144,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "201": {
@@ -3797,7 +3800,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -6074,7 +6078,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {

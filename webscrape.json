@@ -18102,7 +18102,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -19384,7 +19385,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -22648,7 +22650,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -74324,7 +74327,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -75056,7 +75060,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -147964,7 +147969,7 @@
           },
           "/individuals/calculations/{nino}/self-assessment/{taxYear}/{calculationId}": {
             "get": {
-              "description": "This endpoint allows the developer to retrieve all the tax calculation data \nfor a given National Insurance number and Calculation ID.\n\nNote: if the calculation has been triggered recently and has not yet completed, this endpoint will return 404 Not Found.\n\n### Test data\nScenario simulations using `Gov-Test-Scenario` headers is only available in the sandbox environment.\n\n| Header Value (Gov-Test-Scenario)   | Scenario                                                                           |\n|------------------------------------|------------------------------------------------------------------------------------|\n| N/A - DEFAULT                      | Simulates success response.                                                        |\n| NOT_FOUND                          | Simulates the scenario where no data is found.                                     |\n| ERROR_MESSAGES_EXIST               | Simulates the scenario where errors exist and no calculation has been generated.  |\n| UK_MULTIPLE_INCOMES_EXAMPLE        | Simulates an example tax calculation for a UK FHL Property business with Savings and Dividends. |\n| UK_PROP_DIVIDENDS_EXAMPLE          | Simulates an example tax calculation for a UK Property (Non-FHL) business with Dividends. |\n| UK_PROP_GIFTAID_EXAMPLE            | Simulates an example tax calculation for a UK Property (Non-FHL) business with Gift Aid. |\n| UK_PROP_SAVINGS_EXAMPLE            | Simulates an example tax calculation for a UK Property (Non-FHL) business with Savings. |\n| UK_SE_GIFTAID_EXAMPLE              | Simulates an example tax calculation for a UK Self-Employment business with Gift Aid. |\n| UK_SE_SAVINGS_EXAMPLE              | Simulates an example tax calculation for a UK Self-Employment business with Savings. |\n| SCOT_SE_DIVIDENDS_EXAMPLE          | Simulates an example tax calculation for a Scottish Self-Employment business with Dividends. |\n| DYNAMIC                            | The date fields in the response are made dynamic based on the tax year passed within the request.<br><br/> The dynamic response will work for tax years (taxYear) starting 2023-24 onwards. For any previous tax years supplied, it will result in a HTTP 400 (RULE_INCORRECT_GOV_TEST_SCENARIO) error being returned. |\n",
+              "description": "This endpoint allows the developer to retrieve all the tax calculation data \nfor a given National Insurance number and Calculation ID.\n\n**Note:** if the calculation has been triggered recently and has not yet completed, this endpoint will return 404 Not Found.\n\n\n\n### Test data\nScenario simulations using `Gov-Test-Scenario` headers is only available in the sandbox environment.\n\n| Header Value (Gov-Test-Scenario)   | Scenario                                                                           |\n|------------------------------------|------------------------------------------------------------------------------------|\n| N/A - DEFAULT                      | Simulates success response.                                                        |\n| NOT_FOUND                          | Simulates the scenario where no data is found.                                     |\n| ERROR_MESSAGES_EXIST               | Simulates the scenario where errors exist and no calculation has been generated.  |\n| UK_MULTIPLE_INCOMES_EXAMPLE        | Simulates an example tax calculation for a UK FHL Property business with Savings and Dividends. |\n| UK_PROP_DIVIDENDS_EXAMPLE          | Simulates an example tax calculation for a UK Property (Non-FHL) business with Dividends. |\n| UK_PROP_GIFTAID_EXAMPLE            | Simulates an example tax calculation for a UK Property (Non-FHL) business with Gift Aid. |\n| UK_PROP_SAVINGS_EXAMPLE            | Simulates an example tax calculation for a UK Property (Non-FHL) business with Savings. |\n| UK_SE_GIFTAID_EXAMPLE              | Simulates an example tax calculation for a UK Self-Employment business with Gift Aid. |\n| UK_SE_SAVINGS_EXAMPLE              | Simulates an example tax calculation for a UK Self-Employment business with Savings. |\n| SCOT_SE_DIVIDENDS_EXAMPLE          | Simulates an example tax calculation for a Scottish Self-Employment business with Dividends. |\n| DYNAMIC                            | The date fields in the response are made dynamic based on the tax year passed within the request.<br><br/> The dynamic response will work for tax years (taxYear) starting 2023-24 onwards. For any previous tax years supplied, it will result in a HTTP 400 (RULE_INCORRECT_GOV_TEST_SCENARIO) error being returned. |\n",
               "parameters": [
                 {
                   "description": "National Insurance number, in the format `AA999999A`\n",
@@ -225010,7 +225015,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "201": {
@@ -227310,7 +227316,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -227976,7 +227983,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "201": {
@@ -228631,7 +228639,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -230908,7 +230917,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -233061,7 +233071,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -235845,7 +235856,8 @@
                       }
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -238075,7 +238087,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -239321,7 +239334,8 @@
                       }
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -244688,7 +244702,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -247559,7 +247574,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -250276,7 +250292,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -252284,7 +252301,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -255733,7 +255751,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -257563,7 +257582,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -258235,7 +258255,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "201": {
@@ -260058,7 +260079,8 @@
                       }
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -262157,7 +262179,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -263991,7 +264014,8 @@
                       }
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -266137,7 +266161,8 @@
                       }
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -267907,7 +267932,8 @@
                       }
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -270515,7 +270541,8 @@
                       }
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -271775,7 +271802,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -273620,7 +273648,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -275270,7 +275299,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -279277,7 +279307,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -282427,7 +282458,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -284882,7 +284914,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -285419,7 +285452,7 @@
           }
         },
         "info": {
-          "description": "# Send fraud prevention data\nHMRC monitors transactions to help protect your customers' confidential data from criminals and fraudsters. \n\n<div class=\"govuk-warning-text warning-icon-fix\">\n  <span class=\"govuk-warning-text__icon warning-icon-ui-fix\" aria-hidden=\"true\">!</span>\n  <strong class=\"govuk-warning-text__text\">\n    <span class=\"govuk-warning-text__assistive\">Warning</span>\n    You are required by law to submit header data for this API. This includes all associated APIs and endpoints.\n  </strong>\n</div>\n\n[Check the data you need to send](/guides/fraud-prevention/). You can also use the [Test API](/api-documentation/docs/api/service/txm-fph-validator-api/1.0) during initial development and as part of your quality assurance checks.\n\n# Mapping APIs to Self Assessment tax return forms\nSome parameters in this API map to box numbers in one or more Self Assessment tax return forms. To learn more and to download this mapping information as a CSV file, go to [income-tax-mtd-changelog/mapping](https://github.com/hmrc/income-tax-mtd-changelog?tab=readme-ov-file#mapping-apis-to-self-assessment-tax-return-forms) on GitHub. \n\n# Changelog\nYou can find the changelog in the [income-tax-mtd-changelog](https://github.com/hmrc/income-tax-mtd-changelog/#readme) on GitHub.\n\n# Support\n\n* Direct reports of bugs or errors in Production or Sandbox code, or queries about HMRC business functionality (such as how a specific field is used by HMRC or why it is needed) to the [Software Development Support Team (SDST)](https://developer.service.hmrc.gov.uk/developer/support).\n* Send queries or feedback related to the design of the APIs (including recommended changes) using the [income-tax-mtd-changelog](https://github.com/hmrc/income-tax-mtd-changelog/issues) GitHub page.\n* <a href=\"/contact/report-technical-problem?newTab=true&service=api-documentation-frontend\" target=\"_blank\">Is this page not working properly? (opens in new tab)</a>\n",
+          "description": "The following endpoints are stateful in the Sandbox:\n* Create and Amend Foreign Income\n* Retrieve Foreign Income\n* Delete Foreign Income\n\n# Send fraud prevention data\nHMRC monitors transactions to help protect your customers' confidential data from criminals and fraudsters. \n\n<div class=\"govuk-warning-text warning-icon-fix\">\n  <span class=\"govuk-warning-text__icon warning-icon-ui-fix\" aria-hidden=\"true\">!</span>\n  <strong class=\"govuk-warning-text__text\">\n    <span class=\"govuk-warning-text__assistive\">Warning</span>\n    You are required by law to submit header data for this API. This includes all associated APIs and endpoints.\n  </strong>\n</div>\n\n[Check the data you need to send](/guides/fraud-prevention/). You can also use the [Test API](/api-documentation/docs/api/service/txm-fph-validator-api/1.0) during initial development and as part of your quality assurance checks.\n\n# Mapping APIs to Self Assessment tax return forms\nSome parameters in this API map to box numbers in one or more Self Assessment tax return forms. To learn more and to download this mapping information as a CSV file, go to [income-tax-mtd-changelog/mapping](https://github.com/hmrc/income-tax-mtd-changelog?tab=readme-ov-file#mapping-apis-to-self-assessment-tax-return-forms) on GitHub. \n\n# Changelog\nYou can find the changelog in the [income-tax-mtd-changelog](https://github.com/hmrc/income-tax-mtd-changelog/#readme) on GitHub.\n\n# Support\n\n* Direct reports of bugs or errors in Production or Sandbox code, or queries about HMRC business functionality (such as how a specific field is used by HMRC or why it is needed) to the [Software Development Support Team (SDST)](https://developer.service.hmrc.gov.uk/developer/support).\n* Send queries or feedback related to the design of the APIs (including recommended changes) using the [income-tax-mtd-changelog](https://github.com/hmrc/income-tax-mtd-changelog/issues) GitHub page.\n* <a href=\"/contact/report-technical-problem?newTab=true&service=api-documentation-frontend\" target=\"_blank\">Is this page not working properly? (opens in new tab)</a>\n",
           "title": "Individuals Foreign Income (MTD)",
           "version": "2.0"
         },
@@ -285931,10 +285964,7 @@
                   ]
                 }
               ],
-              "summary": "Delete Foreign Income",
-              "tags": [
-                "Foreign Income"
-              ]
+              "summary": "Delete Foreign Income"
             },
             "get": {
               "description": "This endpoint enables you to retrieve foreign income:\nforeign earnings and unremittable foreign income.\n\n###  Test data\nScenario simulation using Gov-Test-Scenario headers is only available in the sandbox environment.\n\n| Header Value (Gov-Test-Scenario) | Scenario                                                         |\n| -------------------------------- | ---------------------------------------------------------------- |\n| N/A - DEFAULT                    | Simulates success response.                                      |\n| NOT_FOUND                        | Simulates the scenario where no data is found.                   |\n| REQUEST_CANNOT_BE_FULFILLED      | Simulates the scenario where the request could not be processed. |\n| STATEFUL                         | Performs a stateful retrieve.                                    |\n",
@@ -286057,9 +286087,9 @@
                           },
                           "unremittableForeignIncome": {
                             "type": "array",
+                            "description": "Financial details about unremittable foreign income",
                             "items": {
                               "type": "object",
-                              "description": "Financial details about unremittable foreign income",
                               "properties": {
                                 "countryCode": {
                                   "type": "string",
@@ -286536,10 +286566,7 @@
                   ]
                 }
               ],
-              "summary": "Retrieve Foreign Income",
-              "tags": [
-                "Foreign Income"
-              ]
+              "summary": "Retrieve Foreign Income"
             },
             "put": {
               "description": "This endpoint enables you to create and amend foreign income:\nforeign earnings and unremittable foreign income.\nA National Insurance number and tax year must be provided.\n\n###  Test data\nScenario simulation using Gov-Test-Scenario headers is only available in the sandbox environment.\n\n| Header Value (Gov-Test-Scenario) | Scenario                                                                                        |\n| -------------------------------- | ----------------------------------------------------------------------------------------------- |\n| N/A - DEFAULT                    | Simulates success response.                                                                     |\n| REQUEST_CANNOT_BE_FULFILLED      | Simulates the scenario where the request could not be processed.                                |\n| STATEFUL                         | Performs a stateful create or update.                                                           |\n| OUTSIDE_AMENDMENT_WINDOW         | Simulates the scenario where request cannot be completed as it is outside the amendment window. |\n",
@@ -286665,9 +286692,9 @@
                         },
                         "unremittableForeignIncome": {
                           "type": "array",
+                          "description": "Financial details about unremittable foreign income",
                           "items": {
                             "type": "object",
-                            "description": "Financial details about unremittable foreign income",
                             "properties": {
                               "countryCode": {
                                 "type": "string",
@@ -286700,7 +286727,8 @@
                       }
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -287169,10 +287197,7 @@
                   ]
                 }
               ],
-              "summary": "Create and Amend Foreign Income",
-              "tags": [
-                "Foreign Income"
-              ]
+              "summary": "Create and Amend Foreign Income"
             }
           }
         },
@@ -287184,12 +287209,6 @@
           {
             "description": "Production",
             "url": "https://api.service.hmrc.gov.uk"
-          }
-        ],
-        "tags": [
-          {
-            "description": "Resources relating to an foreign income",
-            "name": "Foreign Income"
           }
         ]
       }
@@ -289024,7 +289043,8 @@
                       }
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -291677,7 +291697,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -292967,9 +292988,9 @@
                               },
                               "businessReceipts": {
                                 "type": "array",
+                                "description": "Financial details about business receipts.",
                                 "items": {
                                   "type": "object",
-                                  "description": "Financial details about business receipts.",
                                   "properties": {
                                     "grossAmount": {
                                       "type": "number",
@@ -292993,9 +293014,9 @@
                               },
                               "allOtherIncomeReceivedWhilstAbroad": {
                                 "type": "array",
+                                "description": "Financial details about all other income received whilst abroad income.",
                                 "items": {
                                   "type": "object",
-                                  "description": "Financial details about all other income received whilst abroad income.",
                                   "properties": {
                                     "countryCode": {
                                       "type": "string",
@@ -293160,9 +293181,9 @@
                               },
                               "postCessationReceipts": {
                                 "type": "array",
+                                "description": "Details of sum received related to the carrying on of the trade after a business ceases to carry on.",
                                 "items": {
                                   "type": "object",
-                                  "description": "Details of sum received related to the carrying on of the trade after a business ceases to carry on.",
                                   "properties": {
                                     "customerReference": {
                                       "type": "string",
@@ -293216,9 +293237,9 @@
                               },
                               "businessReceipts": {
                                 "type": "array",
+                                "description": "Financial details about business receipts.",
                                 "items": {
                                   "type": "object",
-                                  "description": "Financial details about business receipts.",
                                   "properties": {
                                     "grossAmount": {
                                       "type": "number",
@@ -293242,9 +293263,9 @@
                               },
                               "allOtherIncomeReceivedWhilstAbroad": {
                                 "type": "array",
+                                "description": "Financial details about all other income received whilst abroad income.",
                                 "items": {
                                   "type": "object",
-                                  "description": "Financial details about all other income received whilst abroad income.",
                                   "properties": {
                                     "countryCode": {
                                       "type": "string",
@@ -293409,9 +293430,9 @@
                               },
                               "postCessationReceipts": {
                                 "type": "array",
+                                "description": "Details of sum received related to the carrying on of the trade after a business ceases to carry on.",
                                 "items": {
                                   "type": "object",
-                                  "description": "Details of sum received related to the carrying on of the trade after a business ceases to carry on.",
                                   "properties": {
                                     "customerReference": {
                                       "type": "string",
@@ -293465,9 +293486,9 @@
                               },
                               "allOtherIncomeReceivedWhilstAbroad": {
                                 "type": "array",
+                                "description": "Financial details about all other income received whilst abroad income.",
                                 "items": {
                                   "type": "object",
-                                  "description": "Financial details about all other income received whilst abroad income.",
                                   "properties": {
                                     "countryCode": {
                                       "type": "string",
@@ -294729,9 +294750,9 @@
                           "properties": {
                             "postCessationReceipts": {
                               "type": "array",
+                              "description": "Details of sum received related to the carrying on of the trade after a business ceases to carry on.",
                               "items": {
                                 "type": "object",
-                                "description": "Details of sum received related to the carrying on of the trade after a business ceases to carry on.",
                                 "properties": {
                                   "customerReference": {
                                     "type": "string",
@@ -294785,9 +294806,9 @@
                             },
                             "businessReceipts": {
                               "type": "array",
+                              "description": "Financial details about business receipts.",
                               "items": {
                                 "type": "object",
-                                "description": "Financial details about business receipts.",
                                 "properties": {
                                   "grossAmount": {
                                     "type": "number",
@@ -294811,9 +294832,9 @@
                             },
                             "allOtherIncomeReceivedWhilstAbroad": {
                               "type": "array",
+                              "description": "Financial details about all other income received whilst abroad income.",
                               "items": {
                                 "type": "object",
-                                "description": "Financial details about all other income received whilst abroad income.",
                                 "properties": {
                                   "countryCode": {
                                     "type": "string",
@@ -294970,9 +294991,9 @@
                           "properties": {
                             "postCessationReceipts": {
                               "type": "array",
+                              "description": "Details of sum received related to the carrying on of the trade after a business ceases to carry on.",
                               "items": {
                                 "type": "object",
-                                "description": "Details of sum received related to the carrying on of the trade after a business ceases to carry on.",
                                 "properties": {
                                   "customerReference": {
                                     "type": "string",
@@ -295026,9 +295047,9 @@
                             },
                             "allOtherIncomeReceivedWhilstAbroad": {
                               "type": "array",
+                              "description": "Financial details about all other income received whilst abroad income.",
                               "items": {
                                 "type": "object",
-                                "description": "Financial details about all other income received whilst abroad income.",
                                 "properties": {
                                   "countryCode": {
                                     "type": "string",
@@ -295655,7 +295676,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -301623,7 +301645,8 @@
                       }
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -303659,7 +303682,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -305338,7 +305362,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -307390,7 +307415,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -309380,7 +309406,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -311007,7 +311034,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -312974,7 +313002,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -314654,7 +314683,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -317232,7 +317262,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -319235,7 +319266,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -320863,7 +320895,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -322728,7 +322761,8 @@
                       }
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -323878,7 +323912,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -324486,7 +324521,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -325671,7 +325707,8 @@
                       }
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -327130,7 +327167,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -328382,7 +328420,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -329650,7 +329689,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -332838,7 +332878,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -369688,7 +369729,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -387605,7 +387647,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -390510,7 +390553,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -392834,7 +392878,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -394296,7 +394341,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -395760,7 +395806,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "201": {
@@ -398593,7 +398640,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -400625,7 +400673,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -402630,7 +402679,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -403932,7 +403982,8 @@
                       }
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "201": {
@@ -405497,7 +405548,8 @@
                       }
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -406852,7 +406904,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -408529,7 +408582,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -412207,7 +412261,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -413968,7 +414023,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -415496,7 +415552,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "201": {
@@ -418450,7 +418507,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -430902,7 +430960,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -436034,7 +436093,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -446974,7 +447034,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -457303,7 +457364,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -459272,7 +459334,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -475403,7 +475466,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -477432,7 +477496,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
@@ -478907,7 +478972,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "200": {
@@ -482362,7 +482428,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {

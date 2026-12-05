@@ -1361,7 +1361,8 @@
                       "additionalProperties": false
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {

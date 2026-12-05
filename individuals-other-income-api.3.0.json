@@ -3444,7 +3444,8 @@
                       ]
                     }
                   }
-                }
+                },
+                "required": true
               },
               "responses": {
                 "204": {
