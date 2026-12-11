@@ -9165,7 +9165,7 @@
               ]
             },
             "get": {
-              "description": "Checks whether the calling agency has a relationship with the client and, when it does, whether the calling agent user is assigned to the client.",
+              "description": "Checks whether the calling agency has a relationship with the client and, when it does, whether the calling agent user is assigned to the client. For Making Tax Digital for Income Tax, the response also identifies whether the agency acts as the client's main or supporting agent, or can sign the client up to Income Tax Self Assessment (ITSA).",
               "operationId": "checkRelationshipV3",
               "parameters": [
                 {
@@ -9226,7 +9226,21 @@
                   "content": {
                     "application/json": {
                       "examples": {
-                        "assigned": {
+                        "assignedItsaMain": {
+                          "value": {
+                            "agentAuthorised": true,
+                            "agentType": "main",
+                            "userAssigned": true
+                          }
+                        },
+                        "assignedMtdSignup": {
+                          "value": {
+                            "agentAuthorised": true,
+                            "agentType": "mtdSignup",
+                            "userAssigned": true
+                          }
+                        },
+                        "assignedNonMtdIt": {
                           "value": {
                             "agentAuthorised": true,
                             "userAssigned": true
@@ -9237,7 +9251,7 @@
                             "agentAuthorised": false
                           }
                         },
-                        "unassignedMtdItSupporting": {
+                        "unassignedItsaSupporting": {
                           "value": {
                             "agentAuthorised": true,
                             "agentType": "supporting",
@@ -9253,15 +9267,15 @@
                         "properties": {
                           "agentAuthorised": {
                             "type": "boolean",
-                            "description": "Whether the agency has a relationship with the client for the requested service."
+                            "description": "Whether the agency has a relationship with the client for the requested service. When false, userAssigned and agentType are not returned."
                           },
                           "userAssigned": {
                             "type": "boolean",
-                            "description": "Whether the calling agent user is assigned to the client. Present only when agentAuthorised is true."
+                            "description": "Whether the calling agent user is assigned to the client. Present only when agentAuthorised is true. This is always true when agentType is mtdSignup."
                           },
                           "agentType": {
                             "type": "string",
-                            "description": "The MTD-IT relationship type. Present only for an authorised MTD-IT relationship.",
+                            "description": "The type of Income Tax relationship. Present only when the agency is authorised for Making Tax Digital for Income Tax. main means the agency acts as the client's main agent and supporting means it acts as a supporting agent; both apply only when the client is already signed up to Income Tax Self Assessment (ITSA). mtdSignup means the agency can sign the client up to ITSA. The API checks these relationship types in that order and returns the first authorised type.",
                             "enum": [
                               "main",
                               "supporting",
@@ -137373,7 +137387,9 @@
                   "name": "zReference",
                   "required": true,
                   "schema": {
-                    "pattern": "^[zZ]([0-9]{4}|[0-9]{6})$",
+                    "minLength": 5,
+                    "maxLength": 7,
+                    "pattern": "^Z([0-9]{4}|[0-9]{6})$",
                     "type": "string",
                     "example": "Z1234"
                   },
@@ -138608,7 +138624,9 @@
                   "name": "zReference",
                   "required": true,
                   "schema": {
-                    "pattern": "^[zZ]([0-9]{4}|[0-9]{6})$",
+                    "minLength": 5,
+                    "maxLength": 7,
+                    "pattern": "^Z([0-9]{4}|[0-9]{6})$",
                     "type": "string",
                     "example": "Z1234"
                   },
@@ -139135,7 +139153,9 @@
                   "name": "zReference",
                   "required": true,
                   "schema": {
-                    "pattern": "^[zZ]([0-9]{4}|[0-9]{6})$",
+                    "minLength": 5,
+                    "maxLength": 7,
+                    "pattern": "^Z([0-9]{4}|[0-9]{6})$",
                     "type": "string",
                     "example": "Z1234"
                   },
@@ -139700,13 +139720,15 @@
               "operationId": "generateTestReconciliationReport",
               "parameters": [
                 {
-                  "description": "A unique identifier assigned by HMRC to each approved ISA manager. Format: 'Zxxxx'.\n",
+                  "description": "A unique identifier assigned by HMRC to each approved ISA manager. Format: 'Zxxxx' or 'Zxxxxxx'.\n",
                   "explode": false,
                   "in": "path",
                   "name": "zReference",
                   "required": true,
                   "schema": {
-                    "pattern": "^[z|Z][0-9]{4}$",
+                    "minLength": 5,
+                    "maxLength": 7,
+                    "pattern": "^Z([0-9]{4}|[0-9]{6})$",
                     "type": "string",
                     "example": "Z1234"
                   },
@@ -140147,12 +140169,14 @@
               "operationId": "setReportingWindowOverride",
               "parameters": [
                 {
-                  "description": "A unique identifier assigned by HMRC to each approved ISA manager. Format: 'Zxxxx'.",
+                  "description": "A unique identifier assigned by HMRC to each approved ISA manager. Format: 'Zxxxx' or 'Zxxxxxx'.",
                   "in": "path",
                   "name": "zReference",
                   "required": true,
                   "schema": {
-                    "pattern": "^[zZ][0-9]{4}$",
+                    "minLength": 5,
+                    "maxLength": 7,
+                    "pattern": "^Z([0-9]{4}|[0-9]{6})$",
                     "type": "string",
                     "example": "Z1234"
                   }
@@ -197693,6 +197717,15 @@
                                           "maximum": 99999999999.99,
                                           "example": 160.99
                                         },
+                                        "outstandingBusinessIncome": {
+                                          "title": "outstandingBusinessIncome",
+                                          "description": "Any other business income not included in other fields. This value must be between 0 and 99999999999.99 up to 2 decimal places.",
+                                          "type": "number",
+                                          "multipleOf": 0.01,
+                                          "minimum": 0,
+                                          "maximum": 99999999999.99,
+                                          "example": 160.99
+                                        },
                                         "adjustedLoss": {
                                           "title": "adjustedLoss",
                                           "description": "The adjusted loss for the year for the foreign property business. The value must be between 0 and 99999999999.99 up to 2 decimal places.",
@@ -197705,15 +197738,6 @@
                                         "foreignTaxPaid": {
                                           "title": "foreignTaxPaid",
                                           "description": "The amount of foreign tax paid in pounds sterling for the foreign property business. The value must be between 0 and 99999999999.99 up to 2 decimal places.",
-                                          "type": "number",
-                                          "multipleOf": 0.01,
-                                          "minimum": 0,
-                                          "maximum": 99999999999.99,
-                                          "example": 160.99
-                                        },
-                                        "outstandingBusinessIncome": {
-                                          "title": "outstandingBusinessIncome",
-                                          "description": "Any other business income not included in other fields. This value must be between 0 and 99999999999.99 up to 2 decimal places.",
                                           "type": "number",
                                           "multipleOf": 0.01,
                                           "minimum": 0,
@@ -203604,7 +203628,7 @@
           }
         },
         "info": {
-          "description": "Resources relating to generating, retrieving, and completing a final declaration for Self Assessment tax calculations.\n\n# Send fraud prevention data\nHMRC monitors transactions to help protect your customers' confidential data from criminals and fraudsters. \n<div class=\"govuk-warning-text warning-icon-fix\">\n  <span class=\"govuk-warning-text__icon warning-icon-ui-fix\" aria-hidden=\"true\">!</span>\n  <strong class=\"govuk-warning-text__text\">\n    <span class=\"govuk-warning-text__assistive\">Warning</span>\n    You are required by law to submit header data for this API. This includes all associated APIs and endpoints.\n  </strong>\n</div>\n\n[Check the data you need to send](/guides/fraud-prevention/). You can also use the [Test API](/api-documentation/docs/api/service/txm-fph-validator-api/1.0) \nduring initial development and as part of your quality assurance checks.\n\n# Mapping APIs to Self Assessment tax return forms\nSome parameters in this API map to box numbers in one or more Self Assessment tax return forms. To learn more and to download this mapping information as a CSV file, go to [income-tax-mtd-changelog/mapping](https://github.com/hmrc/income-tax-mtd-changelog?tab=readme-ov-file#mapping-apis-to-self-assessment-tax-return-forms) on GitHub.\n\n# Changelog\nYou can find the changelog in the [income-tax-mtd-changelog](https://github.com/hmrc/income-tax-mtd-changelog/#readme) on GitHub.\n\n# Support\n\n* Direct reports of bugs or errors in Production or Sandbox code, or queries about HMRC business functionality (such as how a specific field is used by HMRC or why it is needed) to the [Software Development Support Team (SDST)](https://developer.service.hmrc.gov.uk/developer/support).\n* Send queries or feedback related to the design of the APIs (including recommended changes) using the [income-tax-mtd-changelog](https://github.com/hmrc/income-tax-mtd-changelog/issues) GitHub page.\n* <a href=\"/contact/report-technical-problem?newTab=true&service=api-documentation-frontend\" target=\"_blank\">Is this page not working properly? (opens in new tab)</a>\n",
+          "description": "Resources relating to generating, retrieving, and completing a final declaration for Self Assessment tax calculations.\n\n\nThe following group of endpoints is stateful in the Sandbox:\n* [Provisional Figures Information](#tag/Provisional-Figures-Information)\n\n\n# Send fraud prevention data\nHMRC monitors transactions to help protect your customers' confidential data from criminals and fraudsters. \n<div class=\"govuk-warning-text warning-icon-fix\">\n  <span class=\"govuk-warning-text__icon warning-icon-ui-fix\" aria-hidden=\"true\">!</span>\n  <strong class=\"govuk-warning-text__text\">\n    <span class=\"govuk-warning-text__assistive\">Warning</span>\n    You are required by law to submit header data for this API. This includes all associated APIs and endpoints.\n  </strong>\n</div>\n\n[Check the data you need to send](/guides/fraud-prevention/). You can also use the [Test API](/api-documentation/docs/api/service/txm-fph-validator-api/1.0) \nduring initial development and as part of your quality assurance checks.\n\n# Mapping APIs to Self Assessment tax return forms\nSome parameters in this API map to box numbers in one or more Self Assessment tax return forms. To learn more and to download this mapping information as a CSV file, go to [income-tax-mtd-changelog/mapping](https://github.com/hmrc/income-tax-mtd-changelog?tab=readme-ov-file#mapping-apis-to-self-assessment-tax-return-forms) on GitHub.\n\n# Changelog\nYou can find the changelog in the [income-tax-mtd-changelog](https://github.com/hmrc/income-tax-mtd-changelog/#readme) on GitHub.\n\n# Support\n\n* Direct reports of bugs or errors in Production or Sandbox code, or queries about HMRC business functionality (such as how a specific field is used by HMRC or why it is needed) to the [Software Development Support Team (SDST)](https://developer.service.hmrc.gov.uk/developer/support).\n* Send queries or feedback related to the design of the APIs (including recommended changes) using the [income-tax-mtd-changelog](https://github.com/hmrc/income-tax-mtd-changelog/issues) GitHub page.\n* <a href=\"/contact/report-technical-problem?newTab=true&service=api-documentation-frontend\" target=\"_blank\">Is this page not working properly? (opens in new tab)</a>\n",
           "title": "Individual Calculations (MTD) [test only]",
           "version": "9.0"
         },
@@ -204247,22 +204271,26 @@
                       "schema": {
                         "$schema": "http://json-schema.org/draft-04/schema#",
                         "title": "Retrieve Provisional Figures Information",
-                        "description": "This endpoint is used to retrieve the provisional figures information recorded for a tax return. A National Insurance number and tax year are required.",
+                        "description": "Retrieve Provisional Figures Information Response",
                         "type": "object",
                         "properties": {
                           "submittedOn": {
-                            "description": "The date and time the supplementary information was submitted, in the format `YYYY-MM-DDThh:mm:ss.SSSZ`",
+                            "description": "The date and time the provisional figures information was submitted, in the format `YYYY-MM-DDThh:mm:ss.SSSZ`",
                             "type": "string",
+                            "format": "date-time",
                             "example": "2027-08-24T14:15:22.544Z"
                           },
                           "provisionalFiguresIndicator": {
                             "description": "Indicates whether provisional figures are included in the tax return. The value must be true.",
                             "type": "boolean",
-                            "example": true
+                            "enum": [
+                              true
+                            ]
                           },
                           "expectedDate": {
                             "description": "The expected date when the final figures will be available. This date must be in the future.\n\nMust conform to the format: `YYYY-MM-DD`",
                             "type": "string",
+                            "format": "date",
                             "example": "2027-10-05"
                           },
                           "supplementaryInformation": {
@@ -204779,7 +204807,7 @@
               ]
             },
             "put": {
-              "description": "This endpoint is used to create or amend provisional figures information to confirm whether provisional figures are included in a tax return and, where applicable, to provide the reason for using them and the expected date when final figures will be available. A National Insurance number and tax year are required. This endpoint can only be used after the tax year has ended.\n\n### Test data\nScenario simulations using Gov-Test-Scenario headers is only available in the sandbox environment.\n\n| Header Value (Gov-Test-Scenario)      | Scenario                                                                                        |\n|---------------------------------------|-------------------------------------------------------------------------------------------------|\n| N/A - DEFAULT                         | Simulates success response.                                                                     |\n| OUTSIDE_AMENDMENT_WINDOW              | Simulates the scenario where request cannot be completed as it is outside the amendment window.\t|\n| STATEFUL                              | Performs a stateful create or update.                                                           |\n",
+              "description": "This endpoint is used to create or amend provisional figures information to confirm whether provisional figures are included in a tax return and, where applicable, to provide the reason for using them and the expected date when final figures will be available. A National Insurance number and tax year are required. **This endpoint can only be used after the tax year has ended.**\n\n### Test data\nScenario simulations using Gov-Test-Scenario headers is only available in the sandbox environment.\n\n| Header Value (Gov-Test-Scenario)      | Scenario                                                                                        |\n|---------------------------------------|-------------------------------------------------------------------------------------------------|\n| N/A - DEFAULT                         | Simulates success response.                                                                     |\n| OUTSIDE_AMENDMENT_WINDOW              | Simulates the scenario where request cannot be completed as it is outside the amendment window.\t|\n| STATEFUL                              | Performs a stateful create or update.                                                           |\n",
               "parameters": [
                 {
                   "description": "National Insurance number, in the format `AA999999A`\n",
@@ -204867,17 +204895,20 @@
                     "schema": {
                       "$schema": "http://json-schema.org/draft-04/schema#",
                       "title": "Create or Amend Provisional Figures Information",
-                      "description": "This endpoint is used to create or amend provisional figures information to confirm whether provisional figures are included in a tax return and, where applicable, to provide the reason for using them and the expected date when final figures will be available. A National Insurance number and tax year are required. This endpoint can only be used after the tax year has ended.",
+                      "description": "Create or Amend Provisional Figures Information Request",
                       "type": "object",
                       "properties": {
                         "provisionalFiguresIndicator": {
                           "description": "Indicates whether provisional figures are included in the tax return. The value must be true.",
                           "type": "boolean",
-                          "example": true
+                          "enum": [
+                            true
+                          ]
                         },
                         "expectedDate": {
                           "description": "The expected date when the final figures will be available. This date must be in the future.\n\nMust conform to the format: `YYYY-MM-DD`",
                           "type": "string",
+                          "format": "date",
                           "example": "2027-10-05"
                         },
                         "supplementaryInformation": {
@@ -239295,6 +239326,15 @@
                                           "maximum": 99999999999.99,
                                           "example": 160.99
                                         },
+                                        "outstandingBusinessIncome": {
+                                          "title": "outstandingBusinessIncome",
+                                          "description": "Any other business income not included in other fields. This value must be between 0 and 99999999999.99 up to 2 decimal places.",
+                                          "type": "number",
+                                          "multipleOf": 0.01,
+                                          "minimum": 0,
+                                          "maximum": 99999999999.99,
+                                          "example": 160.99
+                                        },
                                         "adjustedLoss": {
                                           "title": "adjustedLoss",
                                           "description": "The adjusted loss for the year for the foreign property business. The value must be between 0 and 99999999999.99 up to 2 decimal places.",
@@ -239307,15 +239347,6 @@
                                         "foreignTaxPaid": {
                                           "title": "foreignTaxPaid",
                                           "description": "The amount of foreign tax paid in pounds sterling for the foreign property business. The value must be between 0 and 99999999999.99 up to 2 decimal places.",
-                                          "type": "number",
-                                          "multipleOf": 0.01,
-                                          "minimum": 0,
-                                          "maximum": 99999999999.99,
-                                          "example": 160.99
-                                        },
-                                        "outstandingBusinessIncome": {
-                                          "title": "outstandingBusinessIncome",
-                                          "description": "Any other business income not included in other fields. This value must be between 0 and 99999999999.99 up to 2 decimal places.",
                                           "type": "number",
                                           "multipleOf": 0.01,
                                           "minimum": 0,
@@ -247540,6 +247571,15 @@
                                           "maximum": 99999999999.99,
                                           "example": 160.99
                                         },
+                                        "outstandingBusinessIncome": {
+                                          "title": "outstandingBusinessIncome",
+                                          "description": "Any other business income not included in other fields. This value must be between 0 and 99999999999.99 up to 2 decimal places.",
+                                          "type": "number",
+                                          "multipleOf": 0.01,
+                                          "minimum": 0,
+                                          "maximum": 99999999999.99,
+                                          "example": 160.99
+                                        },
                                         "adjustedLoss": {
                                           "title": "adjustedLoss",
                                           "description": "The adjusted loss for the year for the foreign property business. The value must be between 0 and 99999999999.99 up to 2 decimal places.",
@@ -247552,15 +247592,6 @@
                                         "foreignTaxPaid": {
                                           "title": "foreignTaxPaid",
                                           "description": "The amount of foreign tax paid in pounds sterling for the foreign property business. The value must be between 0 and 99999999999.99 up to 2 decimal places.",
-                                          "type": "number",
-                                          "multipleOf": 0.01,
-                                          "minimum": 0,
-                                          "maximum": 99999999999.99,
-                                          "example": 160.99
-                                        },
-                                        "outstandingBusinessIncome": {
-                                          "title": "outstandingBusinessIncome",
-                                          "description": "Any other business income not included in other fields. This value must be between 0 and 99999999999.99 up to 2 decimal places.",
                                           "type": "number",
                                           "multipleOf": 0.01,
                                           "minimum": 0,
@@ -452986,71 +453017,55 @@
                         "description": "Consolidated income and expenses request given any tax year",
                         "value": {
                           "expenses": {
-                            "consolidatedExpenses": 235.78
+                            "consolidatedExpenses": 5000.99
                           },
-                          "fromDate": "2019-03-11",
                           "income": {
-                            "otherIncome": 567.89,
-                            "periodAmount": 123.45,
-                            "premiumsOfLeaseGrant": 2355.45,
+                            "otherIncome": 5000.99,
+                            "periodAmount": 5000.99,
+                            "premiumsOfLeaseGrant": 5000.99,
                             "rentARoom": {
-                              "rentsReceived": 567.56
+                              "rentsReceived": 5000.99
                             },
-                            "reversePremiums": 454.56,
-                            "taxDeducted": 234.53
-                          },
-                          "toDate": "2020-04-23"
+                            "reversePremiums": 5000.99,
+                            "taxDeducted": 5000.99
+                          }
                         }
                       },
                       "full-income-expenses-request": {
                         "description": "Full income and expenses request given any tax year",
                         "value": {
                           "expenses": {
-                            "costOfServices": 678.34,
-                            "financialCosts": 453.56,
-                            "other": 682.34,
-                            "premisesRunningCosts": 567.53,
-                            "professionalFees": 535.78,
+                            "costOfServices": 5000.99,
+                            "financialCosts": 5000.99,
+                            "other": 5000.99,
+                            "premisesRunningCosts": 5000.99,
+                            "professionalFees": 5000.99,
                             "rentARoom": {
-                              "amountClaimed": 545.9
+                              "amountClaimed": 5000.99
                             },
-                            "repairsAndMaintenance": 324.65,
-                            "residentialFinancialCost": 1000.45,
-                            "residentialFinancialCostsCarriedForward": 672.34,
-                            "travelCosts": 645.56
+                            "repairsAndMaintenance": 5000.99,
+                            "residentialFinancialCost": 5000.99,
+                            "residentialFinancialCostsCarriedForward": 5000.99,
+                            "travelCosts": 5000.99
                           },
-                          "fromDate": "2019-03-11",
                           "income": {
-                            "otherIncome": 567.89,
-                            "periodAmount": 123.45,
-                            "premiumsOfLeaseGrant": 2355.45,
+                            "otherIncome": 5000.99,
+                            "periodAmount": 5000.99,
+                            "premiumsOfLeaseGrant": 5000.99,
                             "rentARoom": {
-                              "rentsReceived": 567.56
+                              "rentsReceived": 5000.99
                             },
-                            "reversePremiums": 454.56,
-                            "taxDeducted": 234.53
-                          },
-                          "toDate": "2020-04-23"
+                            "reversePremiums": 5000.99,
+                            "taxDeducted": 5000.99
+                          }
                         }
                       }
                     },
                     "schema": {
                       "$schema": "https://json-schema.org/draft/2019-09/schema",
-                      "type": "object",
                       "title": "Given any tax year",
+                      "type": "object",
                       "properties": {
-                        "fromDate": {
-                          "description": "The first day that the income and expenses period summary covers. Must conform to the format YYYY-MM-DD (Our systems only accept dates between 1900-01-01 and 2100-01-01)",
-                          "type": "string",
-                          "format": "date",
-                          "example": "2020-01-01"
-                        },
-                        "toDate": {
-                          "description": "The last day that the income and expenses period summary covers. Must conform to the format YYYY-MM-DD (Our systems only accept dates between 1900-01-01 and 2100-01-01)",
-                          "type": "string",
-                          "format": "date",
-                          "example": "2020-01-01"
-                        },
                         "income": {
                           "description": "Object containing the details about income",
                           "type": "object",
@@ -453211,11 +453226,7 @@
                             }
                           }
                         }
-                      },
-                      "required": [
-                        "fromDate",
-                        "toDate"
-                      ]
+                      }
                     }
                   }
                 },
@@ -473132,7 +473143,7 @@
                                   "latePaymentPenalty1LowerRatePercentage": 2,
                                   "latePaymentPenalty2Days": 31,
                                   "latePaymentPenalty2Percentage": 4,
-                                  "parentChargeFormalStandover": true,
+                                  "parentChargeInformalStandover": true,
                                   "penaltyAmountAccruing": 4018,
                                   "penaltyAmountOutstanding": 7014.84,
                                   "penaltyAmountPaid": 4507.2,
@@ -473140,6 +473151,7 @@
                                   "penaltyCategory": "lpp1",
                                   "penaltyChargeCreationDate": "2024-12-08",
                                   "penaltyChargeDueDate": "2025-01-08",
+                                  "penaltyChargeInformalStandover": true,
                                   "penaltyChargeReference": "XP298765432109",
                                   "penaltyStatus": "accruing",
                                   "principalChargeBillingFrom": "2024-07-01",
@@ -473236,6 +473248,7 @@
                                 "activePenaltyPoints": 1,
                                 "inactivePenaltyPoints": 1,
                                 "penaltyChargeAmount": 0,
+                                "penaltyChargeInformalStandover": true,
                                 "periodOfComplianceAchievement": "2025-11-30",
                                 "regimeThreshold": 4
                               }
@@ -473345,6 +473358,11 @@
                                     "minimum": -99999999999.99,
                                     "maximum": 99999999999.99,
                                     "example": 684.25
+                                  },
+                                  "penaltyChargeInformalStandover": {
+                                    "description": "[Test only] Indicates whether an informal standover is active on the associated penalty charge.",
+                                    "type": "boolean",
+                                    "example": true
                                   }
                                 },
                                 "additionalProperties": false,
@@ -473643,9 +473661,7 @@
                                     "accrualsPaused": {
                                       "description": "[Test only] Indicates whether further accruals are temporarily stopped because a standover lock is active. If false, accruals continue to be calculated as normal.",
                                       "type": "boolean",
-                                      "enum": [
-                                        true
-                                      ]
+                                      "example": true
                                     },
                                     "penaltyAmountPosted": {
                                       "description": "The penalty amount that has been posted to the account. The value must be between -99999999999.99 and 99999999999.99 up to 2 decimal places.",
@@ -473821,26 +473837,15 @@
                                       "format": "date",
                                       "example": "2024-11-07"
                                     },
-                                    "parentChargeFormalStandover": {
-                                      "description": "[Test only] Indicates whether the parent charge is currently under a formal standover.",
-                                      "type": "boolean",
-                                      "enum": [
-                                        true
-                                      ]
-                                    },
                                     "parentChargeInformalStandover": {
                                       "description": "[Test only] Indicates whether an informal standover is active on the parent charge.",
                                       "type": "boolean",
-                                      "enum": [
-                                        true
-                                      ]
+                                      "example": true
                                     },
                                     "penaltyChargeInformalStandover": {
                                       "description": "[Test only] Indicates whether an informal standover is active on the associated penalty charge.",
                                       "type": "boolean",
-                                      "enum": [
-                                        true
-                                      ]
+                                      "example": true
                                     },
                                     "principalChargeLatestClearing": {
                                       "description": "The date that the principal charge was paid. Must conform to the format `YYYY-MM-DD`.",
@@ -473881,20 +473886,18 @@
                                       "type": "object",
                                       "properties": {
                                         "penaltyChargeIndicator": {
-                                          "description": "[Test only] Indicates whether the penalty charge is included in an active Time to Pay arrangement.",
+                                          "description": "Indicates whether the penalty charge is included in an active Time to Pay arrangement.",
                                           "type": "boolean",
-                                          "enum": [
-                                            true
-                                          ]
+                                          "example": true
                                         },
                                         "startDate": {
-                                          "description": "[Test only] The start date of the Time to Pay arrangement covering the penalty charge. Must conform to the format `YYYY-MM-DD`.",
+                                          "description": "The start date of the Time to Pay arrangement covering the penalty charge. Must conform to the format `YYYY-MM-DD`.",
                                           "type": "string",
                                           "format": "date",
                                           "example": "2026-06-24"
                                         },
                                         "endDate": {
-                                          "description": "[Test only] The end date of the Time to Pay arrangement covering the penalty charge. Must conform to the format `YYYY-MM-DD`.",
+                                          "description": "The end date of the Time to Pay arrangement covering the penalty charge. Must conform to the format `YYYY-MM-DD`.",
                                           "type": "string",
                                           "format": "date",
                                           "example": "2026-06-24"
@@ -473906,20 +473909,18 @@
                                       "type": "object",
                                       "properties": {
                                         "parentChargeIndicator": {
-                                          "description": "[Test only] Indicates whether the parent charge is included in an active Time to Pay arrangement.",
+                                          "description": "Indicates whether the parent charge is included in an active Time to Pay arrangement.",
                                           "type": "boolean",
-                                          "enum": [
-                                            true
-                                          ]
+                                          "example": true
                                         },
                                         "startDate": {
-                                          "description": "[Test only] The start date of the Time to Pay arrangement covering the parent charge. Must conform to the format `YYYY-MM-DD`.",
+                                          "description": "The start date of the Time to Pay arrangement covering the parent charge. Must conform to the format `YYYY-MM-DD`.",
                                           "type": "string",
                                           "format": "date",
                                           "example": "2026-06-24"
                                         },
                                         "endDate": {
-                                          "description": "[Test only] The end date of the Time to Pay arrangement covering the parent charge. Must conform to the format `YYYY-MM-DD`.",
+                                          "description": "The end date of the Time to Pay arrangement covering the parent charge. Must conform to the format `YYYY-MM-DD`.",
                                           "type": "string",
                                           "format": "date",
                                           "example": "2026-06-24"

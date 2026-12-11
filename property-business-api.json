@@ -20853,71 +20853,55 @@
                         "description": "Consolidated income and expenses request given any tax year",
                         "value": {
                           "expenses": {
-                            "consolidatedExpenses": 235.78
+                            "consolidatedExpenses": 5000.99
                           },
-                          "fromDate": "2019-03-11",
                           "income": {
-                            "otherIncome": 567.89,
-                            "periodAmount": 123.45,
-                            "premiumsOfLeaseGrant": 2355.45,
+                            "otherIncome": 5000.99,
+                            "periodAmount": 5000.99,
+                            "premiumsOfLeaseGrant": 5000.99,
                             "rentARoom": {
-                              "rentsReceived": 567.56
+                              "rentsReceived": 5000.99
                             },
-                            "reversePremiums": 454.56,
-                            "taxDeducted": 234.53
-                          },
-                          "toDate": "2020-04-23"
+                            "reversePremiums": 5000.99,
+                            "taxDeducted": 5000.99
+                          }
                         }
                       },
                       "full-income-expenses-request": {
                         "description": "Full income and expenses request given any tax year",
                         "value": {
                           "expenses": {
-                            "costOfServices": 678.34,
-                            "financialCosts": 453.56,
-                            "other": 682.34,
-                            "premisesRunningCosts": 567.53,
-                            "professionalFees": 535.78,
+                            "costOfServices": 5000.99,
+                            "financialCosts": 5000.99,
+                            "other": 5000.99,
+                            "premisesRunningCosts": 5000.99,
+                            "professionalFees": 5000.99,
                             "rentARoom": {
-                              "amountClaimed": 545.9
+                              "amountClaimed": 5000.99
                             },
-                            "repairsAndMaintenance": 324.65,
-                            "residentialFinancialCost": 1000.45,
-                            "residentialFinancialCostsCarriedForward": 672.34,
-                            "travelCosts": 645.56
+                            "repairsAndMaintenance": 5000.99,
+                            "residentialFinancialCost": 5000.99,
+                            "residentialFinancialCostsCarriedForward": 5000.99,
+                            "travelCosts": 5000.99
                           },
-                          "fromDate": "2019-03-11",
                           "income": {
-                            "otherIncome": 567.89,
-                            "periodAmount": 123.45,
-                            "premiumsOfLeaseGrant": 2355.45,
+                            "otherIncome": 5000.99,
+                            "periodAmount": 5000.99,
+                            "premiumsOfLeaseGrant": 5000.99,
                             "rentARoom": {
-                              "rentsReceived": 567.56
+                              "rentsReceived": 5000.99
                             },
-                            "reversePremiums": 454.56,
-                            "taxDeducted": 234.53
-                          },
-                          "toDate": "2020-04-23"
+                            "reversePremiums": 5000.99,
+                            "taxDeducted": 5000.99
+                          }
                         }
                       }
                     },
                     "schema": {
                       "$schema": "https://json-schema.org/draft/2019-09/schema",
-                      "type": "object",
                       "title": "Given any tax year",
+                      "type": "object",
                       "properties": {
-                        "fromDate": {
-                          "description": "The first day that the income and expenses period summary covers. Must conform to the format YYYY-MM-DD (Our systems only accept dates between 1900-01-01 and 2100-01-01)",
-                          "type": "string",
-                          "format": "date",
-                          "example": "2020-01-01"
-                        },
-                        "toDate": {
-                          "description": "The last day that the income and expenses period summary covers. Must conform to the format YYYY-MM-DD (Our systems only accept dates between 1900-01-01 and 2100-01-01)",
-                          "type": "string",
-                          "format": "date",
-                          "example": "2020-01-01"
-                        },
                         "income": {
                           "description": "Object containing the details about income",
                           "type": "object",
@@ -21078,11 +21062,7 @@
                             }
                           }
                         }
-                      },
-                      "required": [
-                        "fromDate",
-                        "toDate"
-                      ]
+                      }
                     }
                   }
                 },

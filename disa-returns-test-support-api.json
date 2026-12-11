@@ -33,13 +33,15 @@
               "operationId": "generateTestReconciliationReport",
               "parameters": [
                 {
-                  "description": "A unique identifier assigned by HMRC to each approved ISA manager. Format: 'Zxxxx'.\n",
+                  "description": "A unique identifier assigned by HMRC to each approved ISA manager. Format: 'Zxxxx' or 'Zxxxxxx'.\n",
                   "explode": false,
                   "in": "path",
                   "name": "zReference",
                   "required": true,
                   "schema": {
-                    "pattern": "^[z|Z][0-9]{4}$",
+                    "minLength": 5,
+                    "maxLength": 7,
+                    "pattern": "^Z([0-9]{4}|[0-9]{6})$",
                     "type": "string",
                     "example": "Z1234"
                   },
@@ -480,12 +482,14 @@
               "operationId": "setReportingWindowOverride",
               "parameters": [
                 {
-                  "description": "A unique identifier assigned by HMRC to each approved ISA manager. Format: 'Zxxxx'.",
+                  "description": "A unique identifier assigned by HMRC to each approved ISA manager. Format: 'Zxxxx' or 'Zxxxxxx'.",
                   "in": "path",
                   "name": "zReference",
                   "required": true,
                   "schema": {
-                    "pattern": "^[zZ][0-9]{4}$",
+                    "minLength": 5,
+                    "maxLength": 7,
+                    "pattern": "^Z([0-9]{4}|[0-9]{6})$",
                     "type": "string",
                     "example": "Z1234"
                   }

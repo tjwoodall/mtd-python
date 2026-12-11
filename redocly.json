@@ -9165,7 +9165,7 @@
               ]
             },
             "get": {
-              "description": "Checks whether the calling agency has a relationship with the client and, when it does, whether the calling agent user is assigned to the client.",
+              "description": "Checks whether the calling agency has a relationship with the client and, when it does, whether the calling agent user is assigned to the client. For Making Tax Digital for Income Tax, the response also identifies whether the agency acts as the client's main or supporting agent, or can sign the client up to Income Tax Self Assessment (ITSA).",
               "operationId": "checkRelationshipV3",
               "parameters": [
                 {
@@ -9226,7 +9226,21 @@
                   "content": {
                     "application/json": {
                       "examples": {
-                        "assigned": {
+                        "assignedItsaMain": {
+                          "value": {
+                            "agentAuthorised": true,
+                            "agentType": "main",
+                            "userAssigned": true
+                          }
+                        },
+                        "assignedMtdSignup": {
+                          "value": {
+                            "agentAuthorised": true,
+                            "agentType": "mtdSignup",
+                            "userAssigned": true
+                          }
+                        },
+                        "assignedNonMtdIt": {
                           "value": {
                             "agentAuthorised": true,
                             "userAssigned": true
@@ -9237,7 +9251,7 @@
                             "agentAuthorised": false
                           }
                         },
-                        "unassignedMtdItSupporting": {
+                        "unassignedItsaSupporting": {
                           "value": {
                             "agentAuthorised": true,
                             "agentType": "supporting",
@@ -9248,11 +9262,11 @@
                       "schema": {
                         "properties": {
                           "agentAuthorised": {
-                            "description": "Whether the agency has a relationship with the client for the requested service.",
+                            "description": "Whether the agency has a relationship with the client for the requested service. When false, userAssigned and agentType are not returned.",
                             "type": "boolean"
                           },
                           "agentType": {
-                            "description": "The MTD-IT relationship type. Present only for an authorised MTD-IT relationship.",
+                            "description": "The type of Income Tax relationship. Present only when the agency is authorised for Making Tax Digital for Income Tax. main means the agency acts as the client's main agent and supporting means it acts as a supporting agent; both apply only when the client is already signed up to Income Tax Self Assessment (ITSA). mtdSignup means the agency can sign the client up to ITSA. The API checks these relationship types in that order and returns the first authorised type.",
                             "enum": [
                               "main",
                               "supporting",
@@ -9261,7 +9275,7 @@
                             "type": "string"
                           },
                           "userAssigned": {
-                            "description": "Whether the calling agent user is assigned to the client. Present only when agentAuthorised is true.",
+                            "description": "Whether the calling agent user is assigned to the client. Present only when agentAuthorised is true. This is always true when agentType is mtdSignup.",
                             "type": "boolean"
                           }
                         },
@@ -187667,7 +187681,7 @@
           }
         },
         "info": {
-          "description": "Resources relating to generating, retrieving, and completing a final declaration for Self Assessment tax calculations.\n\n# Send fraud prevention data\nHMRC monitors transactions to help protect your customers' confidential data from criminals and fraudsters. \n<div class=\"govuk-warning-text warning-icon-fix\">\n  <span class=\"govuk-warning-text__icon warning-icon-ui-fix\" aria-hidden=\"true\">!</span>\n  <strong class=\"govuk-warning-text__text\">\n    <span class=\"govuk-warning-text__assistive\">Warning</span>\n    You are required by law to submit header data for this API. This includes all associated APIs and endpoints.\n  </strong>\n</div>\n\n[Check the data you need to send](/guides/fraud-prevention/). You can also use the [Test API](/api-documentation/docs/api/service/txm-fph-validator-api/1.0) \nduring initial development and as part of your quality assurance checks.\n\n# Mapping APIs to Self Assessment tax return forms\nSome parameters in this API map to box numbers in one or more Self Assessment tax return forms. To learn more and to download this mapping information as a CSV file, go to [income-tax-mtd-changelog/mapping](https://github.com/hmrc/income-tax-mtd-changelog?tab=readme-ov-file#mapping-apis-to-self-assessment-tax-return-forms) on GitHub.\n\n# Changelog\nYou can find the changelog in the [income-tax-mtd-changelog](https://github.com/hmrc/income-tax-mtd-changelog/#readme) on GitHub.\n\n# Support\n\n* Direct reports of bugs or errors in Production or Sandbox code, or queries about HMRC business functionality (such as how a specific field is used by HMRC or why it is needed) to the [Software Development Support Team (SDST)](https://developer.service.hmrc.gov.uk/developer/support).\n* Send queries or feedback related to the design of the APIs (including recommended changes) using the [income-tax-mtd-changelog](https://github.com/hmrc/income-tax-mtd-changelog/issues) GitHub page.\n* <a href=\"/contact/report-technical-problem?newTab=true&service=api-documentation-frontend\" target=\"_blank\">Is this page not working properly? (opens in new tab)</a>\n",
+          "description": "Resources relating to generating, retrieving, and completing a final declaration for Self Assessment tax calculations.\n\n\n\n# Send fraud prevention data\nHMRC monitors transactions to help protect your customers' confidential data from criminals and fraudsters. \n<div class=\"govuk-warning-text warning-icon-fix\">\n  <span class=\"govuk-warning-text__icon warning-icon-ui-fix\" aria-hidden=\"true\">!</span>\n  <strong class=\"govuk-warning-text__text\">\n    <span class=\"govuk-warning-text__assistive\">Warning</span>\n    You are required by law to submit header data for this API. This includes all associated APIs and endpoints.\n  </strong>\n</div>\n\n[Check the data you need to send](/guides/fraud-prevention/). You can also use the [Test API](/api-documentation/docs/api/service/txm-fph-validator-api/1.0) \nduring initial development and as part of your quality assurance checks.\n\n# Mapping APIs to Self Assessment tax return forms\nSome parameters in this API map to box numbers in one or more Self Assessment tax return forms. To learn more and to download this mapping information as a CSV file, go to [income-tax-mtd-changelog/mapping](https://github.com/hmrc/income-tax-mtd-changelog?tab=readme-ov-file#mapping-apis-to-self-assessment-tax-return-forms) on GitHub.\n\n# Changelog\nYou can find the changelog in the [income-tax-mtd-changelog](https://github.com/hmrc/income-tax-mtd-changelog/#readme) on GitHub.\n\n# Support\n\n* Direct reports of bugs or errors in Production or Sandbox code, or queries about HMRC business functionality (such as how a specific field is used by HMRC or why it is needed) to the [Software Development Support Team (SDST)](https://developer.service.hmrc.gov.uk/developer/support).\n* Send queries or feedback related to the design of the APIs (including recommended changes) using the [income-tax-mtd-changelog](https://github.com/hmrc/income-tax-mtd-changelog/issues) GitHub page.\n* <a href=\"/contact/report-technical-problem?newTab=true&service=api-documentation-frontend\" target=\"_blank\">Is this page not working properly? (opens in new tab)</a>\n",
           "title": "Individual Calculations (MTD) [test only]",
           "version": "9.0"
         },
@@ -226682,7 +226696,7 @@
         ],
         "tags": [
           {
-            "description": "Here a developer can:\n  - list self-assessment tax calculations for a given National Insurance number (NINO) and tax year\n  - trigger a self-assessment tax calculation for a given tax year\n  - retrieve all the tax calculation data for a given NINO and Calculation ID\n",
+            "description": "Here a developer can:\n  - list self-assessment tax calculations for a given National Insurance number (NINO) and tax year\n  - trigger a self-assessment tax calculation for a given tax year\n  - retrieve all the tax calculation data for a given NINO and Calculation ID\n  \n",
             "name": "Tax Calculations"
           },
           {
@@ -411270,51 +411284,47 @@
                         "description": "Consolidated income and expenses request given any tax year",
                         "value": {
                           "expenses": {
-                            "consolidatedExpenses": 235.78
+                            "consolidatedExpenses": 5000.99
                           },
-                          "fromDate": "2019-03-11",
                           "income": {
-                            "otherIncome": 567.89,
-                            "periodAmount": 123.45,
-                            "premiumsOfLeaseGrant": 2355.45,
+                            "otherIncome": 5000.99,
+                            "periodAmount": 5000.99,
+                            "premiumsOfLeaseGrant": 5000.99,
                             "rentARoom": {
-                              "rentsReceived": 567.56
+                              "rentsReceived": 5000.99
                             },
-                            "reversePremiums": 454.56,
-                            "taxDeducted": 234.53
-                          },
-                          "toDate": "2020-04-23"
+                            "reversePremiums": 5000.99,
+                            "taxDeducted": 5000.99
+                          }
                         }
                       },
                       "full-income-expenses-request": {
                         "description": "Full income and expenses request given any tax year",
                         "value": {
                           "expenses": {
-                            "costOfServices": 678.34,
-                            "financialCosts": 453.56,
-                            "other": 682.34,
-                            "premisesRunningCosts": 567.53,
-                            "professionalFees": 535.78,
+                            "costOfServices": 5000.99,
+                            "financialCosts": 5000.99,
+                            "other": 5000.99,
+                            "premisesRunningCosts": 5000.99,
+                            "professionalFees": 5000.99,
                             "rentARoom": {
-                              "amountClaimed": 545.9
+                              "amountClaimed": 5000.99
                             },
-                            "repairsAndMaintenance": 324.65,
-                            "residentialFinancialCost": 1000.45,
-                            "residentialFinancialCostsCarriedForward": 672.34,
-                            "travelCosts": 645.56
+                            "repairsAndMaintenance": 5000.99,
+                            "residentialFinancialCost": 5000.99,
+                            "residentialFinancialCostsCarriedForward": 5000.99,
+                            "travelCosts": 5000.99
                           },
-                          "fromDate": "2019-03-11",
                           "income": {
-                            "otherIncome": 567.89,
-                            "periodAmount": 123.45,
-                            "premiumsOfLeaseGrant": 2355.45,
+                            "otherIncome": 5000.99,
+                            "periodAmount": 5000.99,
+                            "premiumsOfLeaseGrant": 5000.99,
                             "rentARoom": {
-                              "rentsReceived": 567.56
+                              "rentsReceived": 5000.99
                             },
-                            "reversePremiums": 454.56,
-                            "taxDeducted": 234.53
-                          },
-                          "toDate": "2020-04-23"
+                            "reversePremiums": 5000.99,
+                            "taxDeducted": 5000.99
+                          }
                         }
                       }
                     },
@@ -411421,12 +411431,6 @@
                           },
                           "type": "object"
                         },
-                        "fromDate": {
-                          "description": "The first day that the income and expenses period summary covers. Must conform to the format YYYY-MM-DD (Our systems only accept dates between 1900-01-01 and 2100-01-01)",
-                          "example": "2020-01-01",
-                          "format": "date",
-                          "type": "string"
-                        },
                         "income": {
                           "description": "Object containing the details about income",
                           "properties": {
@@ -411486,18 +411490,8 @@
                             }
                           },
                           "type": "object"
-                        },
-                        "toDate": {
-                          "description": "The last day that the income and expenses period summary covers. Must conform to the format YYYY-MM-DD (Our systems only accept dates between 1900-01-01 and 2100-01-01)",
-                          "example": "2020-01-01",
-                          "format": "date",
-                          "type": "string"
                         }
                       },
-                      "required": [
-                        "fromDate",
-                        "toDate"
-                      ],
                       "title": "Given any tax year",
                       "type": "object"
                     }

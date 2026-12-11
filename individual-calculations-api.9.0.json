@@ -22,7 +22,7 @@
           }
         },
         "info": {
-          "description": "Resources relating to generating, retrieving, and completing a final declaration for Self Assessment tax calculations.\n\n# Send fraud prevention data\nHMRC monitors transactions to help protect your customers' confidential data from criminals and fraudsters. \n<div class=\"govuk-warning-text warning-icon-fix\">\n  <span class=\"govuk-warning-text__icon warning-icon-ui-fix\" aria-hidden=\"true\">!</span>\n  <strong class=\"govuk-warning-text__text\">\n    <span class=\"govuk-warning-text__assistive\">Warning</span>\n    You are required by law to submit header data for this API. This includes all associated APIs and endpoints.\n  </strong>\n</div>\n\n[Check the data you need to send](/guides/fraud-prevention/). You can also use the [Test API](/api-documentation/docs/api/service/txm-fph-validator-api/1.0) \nduring initial development and as part of your quality assurance checks.\n\n# Mapping APIs to Self Assessment tax return forms\nSome parameters in this API map to box numbers in one or more Self Assessment tax return forms. To learn more and to download this mapping information as a CSV file, go to [income-tax-mtd-changelog/mapping](https://github.com/hmrc/income-tax-mtd-changelog?tab=readme-ov-file#mapping-apis-to-self-assessment-tax-return-forms) on GitHub.\n\n# Changelog\nYou can find the changelog in the [income-tax-mtd-changelog](https://github.com/hmrc/income-tax-mtd-changelog/#readme) on GitHub.\n\n# Support\n\n* Direct reports of bugs or errors in Production or Sandbox code, or queries about HMRC business functionality (such as how a specific field is used by HMRC or why it is needed) to the [Software Development Support Team (SDST)](https://developer.service.hmrc.gov.uk/developer/support).\n* Send queries or feedback related to the design of the APIs (including recommended changes) using the [income-tax-mtd-changelog](https://github.com/hmrc/income-tax-mtd-changelog/issues) GitHub page.\n* <a href=\"/contact/report-technical-problem?newTab=true&service=api-documentation-frontend\" target=\"_blank\">Is this page not working properly? (opens in new tab)</a>\n",
+          "description": "Resources relating to generating, retrieving, and completing a final declaration for Self Assessment tax calculations.\n\n\nThe following group of endpoints is stateful in the Sandbox:\n* [Provisional Figures Information](#tag/Provisional-Figures-Information)\n\n\n# Send fraud prevention data\nHMRC monitors transactions to help protect your customers' confidential data from criminals and fraudsters. \n<div class=\"govuk-warning-text warning-icon-fix\">\n  <span class=\"govuk-warning-text__icon warning-icon-ui-fix\" aria-hidden=\"true\">!</span>\n  <strong class=\"govuk-warning-text__text\">\n    <span class=\"govuk-warning-text__assistive\">Warning</span>\n    You are required by law to submit header data for this API. This includes all associated APIs and endpoints.\n  </strong>\n</div>\n\n[Check the data you need to send](/guides/fraud-prevention/). You can also use the [Test API](/api-documentation/docs/api/service/txm-fph-validator-api/1.0) \nduring initial development and as part of your quality assurance checks.\n\n# Mapping APIs to Self Assessment tax return forms\nSome parameters in this API map to box numbers in one or more Self Assessment tax return forms. To learn more and to download this mapping information as a CSV file, go to [income-tax-mtd-changelog/mapping](https://github.com/hmrc/income-tax-mtd-changelog?tab=readme-ov-file#mapping-apis-to-self-assessment-tax-return-forms) on GitHub.\n\n# Changelog\nYou can find the changelog in the [income-tax-mtd-changelog](https://github.com/hmrc/income-tax-mtd-changelog/#readme) on GitHub.\n\n# Support\n\n* Direct reports of bugs or errors in Production or Sandbox code, or queries about HMRC business functionality (such as how a specific field is used by HMRC or why it is needed) to the [Software Development Support Team (SDST)](https://developer.service.hmrc.gov.uk/developer/support).\n* Send queries or feedback related to the design of the APIs (including recommended changes) using the [income-tax-mtd-changelog](https://github.com/hmrc/income-tax-mtd-changelog/issues) GitHub page.\n* <a href=\"/contact/report-technical-problem?newTab=true&service=api-documentation-frontend\" target=\"_blank\">Is this page not working properly? (opens in new tab)</a>\n",
           "title": "Individual Calculations (MTD) [test only]",
           "version": "9.0"
         },
@@ -665,22 +665,26 @@
                       "schema": {
                         "$schema": "http://json-schema.org/draft-04/schema#",
                         "title": "Retrieve Provisional Figures Information",
-                        "description": "This endpoint is used to retrieve the provisional figures information recorded for a tax return. A National Insurance number and tax year are required.",
+                        "description": "Retrieve Provisional Figures Information Response",
                         "type": "object",
                         "properties": {
                           "submittedOn": {
-                            "description": "The date and time the supplementary information was submitted, in the format `YYYY-MM-DDThh:mm:ss.SSSZ`",
+                            "description": "The date and time the provisional figures information was submitted, in the format `YYYY-MM-DDThh:mm:ss.SSSZ`",
                             "type": "string",
+                            "format": "date-time",
                             "example": "2027-08-24T14:15:22.544Z"
                           },
                           "provisionalFiguresIndicator": {
                             "description": "Indicates whether provisional figures are included in the tax return. The value must be true.",
                             "type": "boolean",
-                            "example": true
+                            "enum": [
+                              true
+                            ]
                           },
                           "expectedDate": {
                             "description": "The expected date when the final figures will be available. This date must be in the future.\n\nMust conform to the format: `YYYY-MM-DD`",
                             "type": "string",
+                            "format": "date",
                             "example": "2027-10-05"
                           },
                           "supplementaryInformation": {
@@ -1197,7 +1201,7 @@
               ]
             },
             "put": {
-              "description": "This endpoint is used to create or amend provisional figures information to confirm whether provisional figures are included in a tax return and, where applicable, to provide the reason for using them and the expected date when final figures will be available. A National Insurance number and tax year are required. This endpoint can only be used after the tax year has ended.\n\n### Test data\nScenario simulations using Gov-Test-Scenario headers is only available in the sandbox environment.\n\n| Header Value (Gov-Test-Scenario)      | Scenario                                                                                        |\n|---------------------------------------|-------------------------------------------------------------------------------------------------|\n| N/A - DEFAULT                         | Simulates success response.                                                                     |\n| OUTSIDE_AMENDMENT_WINDOW              | Simulates the scenario where request cannot be completed as it is outside the amendment window.\t|\n| STATEFUL                              | Performs a stateful create or update.                                                           |\n",
+              "description": "This endpoint is used to create or amend provisional figures information to confirm whether provisional figures are included in a tax return and, where applicable, to provide the reason for using them and the expected date when final figures will be available. A National Insurance number and tax year are required. **This endpoint can only be used after the tax year has ended.**\n\n### Test data\nScenario simulations using Gov-Test-Scenario headers is only available in the sandbox environment.\n\n| Header Value (Gov-Test-Scenario)      | Scenario                                                                                        |\n|---------------------------------------|-------------------------------------------------------------------------------------------------|\n| N/A - DEFAULT                         | Simulates success response.                                                                     |\n| OUTSIDE_AMENDMENT_WINDOW              | Simulates the scenario where request cannot be completed as it is outside the amendment window.\t|\n| STATEFUL                              | Performs a stateful create or update.                                                           |\n",
               "parameters": [
                 {
                   "description": "National Insurance number, in the format `AA999999A`\n",
@@ -1285,17 +1289,20 @@
                     "schema": {
                       "$schema": "http://json-schema.org/draft-04/schema#",
                       "title": "Create or Amend Provisional Figures Information",
-                      "description": "This endpoint is used to create or amend provisional figures information to confirm whether provisional figures are included in a tax return and, where applicable, to provide the reason for using them and the expected date when final figures will be available. A National Insurance number and tax year are required. This endpoint can only be used after the tax year has ended.",
+                      "description": "Create or Amend Provisional Figures Information Request",
                       "type": "object",
                       "properties": {
                         "provisionalFiguresIndicator": {
                           "description": "Indicates whether provisional figures are included in the tax return. The value must be true.",
                           "type": "boolean",
-                          "example": true
+                          "enum": [
+                            true
+                          ]
                         },
                         "expectedDate": {
                           "description": "The expected date when the final figures will be available. This date must be in the future.\n\nMust conform to the format: `YYYY-MM-DD`",
                           "type": "string",
+                          "format": "date",
                           "example": "2027-10-05"
                         },
                         "supplementaryInformation": {
@@ -35713,6 +35720,15 @@
                                           "maximum": 99999999999.99,
                                           "example": 160.99
                                         },
+                                        "outstandingBusinessIncome": {
+                                          "title": "outstandingBusinessIncome",
+                                          "description": "Any other business income not included in other fields. This value must be between 0 and 99999999999.99 up to 2 decimal places.",
+                                          "type": "number",
+                                          "multipleOf": 0.01,
+                                          "minimum": 0,
+                                          "maximum": 99999999999.99,
+                                          "example": 160.99
+                                        },
                                         "adjustedLoss": {
                                           "title": "adjustedLoss",
                                           "description": "The adjusted loss for the year for the foreign property business. The value must be between 0 and 99999999999.99 up to 2 decimal places.",
@@ -35725,15 +35741,6 @@
                                         "foreignTaxPaid": {
                                           "title": "foreignTaxPaid",
                                           "description": "The amount of foreign tax paid in pounds sterling for the foreign property business. The value must be between 0 and 99999999999.99 up to 2 decimal places.",
-                                          "type": "number",
-                                          "multipleOf": 0.01,
-                                          "minimum": 0,
-                                          "maximum": 99999999999.99,
-                                          "example": 160.99
-                                        },
-                                        "outstandingBusinessIncome": {
-                                          "title": "outstandingBusinessIncome",
-                                          "description": "Any other business income not included in other fields. This value must be between 0 and 99999999999.99 up to 2 decimal places.",
                                           "type": "number",
                                           "multipleOf": 0.01,
                                           "minimum": 0,
@@ -43958,6 +43965,15 @@
                                           "maximum": 99999999999.99,
                                           "example": 160.99
                                         },
+                                        "outstandingBusinessIncome": {
+                                          "title": "outstandingBusinessIncome",
+                                          "description": "Any other business income not included in other fields. This value must be between 0 and 99999999999.99 up to 2 decimal places.",
+                                          "type": "number",
+                                          "multipleOf": 0.01,
+                                          "minimum": 0,
+                                          "maximum": 99999999999.99,
+                                          "example": 160.99
+                                        },
                                         "adjustedLoss": {
                                           "title": "adjustedLoss",
                                           "description": "The adjusted loss for the year for the foreign property business. The value must be between 0 and 99999999999.99 up to 2 decimal places.",
@@ -43970,15 +43986,6 @@
                                         "foreignTaxPaid": {
                                           "title": "foreignTaxPaid",
                                           "description": "The amount of foreign tax paid in pounds sterling for the foreign property business. The value must be between 0 and 99999999999.99 up to 2 decimal places.",
-                                          "type": "number",
-                                          "multipleOf": 0.01,
-                                          "minimum": 0,
-                                          "maximum": 99999999999.99,
-                                          "example": 160.99
-                                        },
-                                        "outstandingBusinessIncome": {
-                                          "title": "outstandingBusinessIncome",
-                                          "description": "Any other business income not included in other fields. This value must be between 0 and 99999999999.99 up to 2 decimal places.",
                                           "type": "number",
                                           "multipleOf": 0.01,
                                           "minimum": 0,
