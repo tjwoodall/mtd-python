@@ -22638,7 +22638,7 @@
                           },
                           {
                             "$schema": "http://json-schema.org/draft-04/schema#",
-                            "title": "[Test only] Tax Years 2026-27 Onwards",
+                            "title": "Tax Years 2026-27 Onwards",
                             "type": "object",
                             "description": "This endpoint allows a developer to retrieve adjustments and allowances for a UK property business. For either or both of Furnished Holiday Letting (FHL) or other UK property submissions. A National Insurance number, business ID and tax year are required.",
                             "properties": {
@@ -24458,7 +24458,7 @@
                         },
                         {
                           "$schema": "http://json-schema.org/draft-04/schema#",
-                          "title": "[Test only] For TY 2026-27 and after",
+                          "title": "For TY 2026-27 and after",
                           "type": "object",
                           "properties": {
                             "ukProperty": {

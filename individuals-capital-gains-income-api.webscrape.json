@@ -6553,6 +6553,7 @@
                               "lossesFromQahc": 99999999999.99
                             },
                             "submittedOn": "2027-02-07T16:18:44.403Z",
+                            "supplementaryInformation": "Additional information relating to the disposal of an asset and the justification for the relief code applied.",
                             "unlistedShares": [
                               {
                                 "acquisitionDate": "2026-04-10",
@@ -7463,7 +7464,7 @@
                                 "properties": {
                                   "adjustmentAmount": {
                                     "type": "number",
-                                    "description": "The amount of included adjustments to increase the Capital Gains Tax payable. [Test Only] Negative values are not supported in production.\n\nThe value must be between -99999999999.99 and 99999999999.99 up to 2 decimal places.",
+                                    "description": "The amount of included adjustments to increase the Capital Gains Tax payable.\n\nThe value must be between -99999999999.99 and 99999999999.99 up to 2 decimal places.",
                                     "example": 1999.99,
                                     "multipleOf": 0.01,
                                     "minimum": -99999999999.99,
@@ -7500,7 +7501,7 @@
                           },
                           {
                             "$schema": "http://json-schema.org/draft-04/schema#",
-                            "title": "TY 2026-27 onwards [Test Only]",
+                            "title": "TY 2026-27 onwards ",
                             "type": "object",
                             "properties": {
                               "submittedOn": {
@@ -8171,6 +8172,12 @@
                                     "maximum": 99999999999.99
                                   }
                                 }
+                              },
+                              "supplementaryInformation": {
+                                "type": "string",
+                                "description": "[Test only] Additional information relating to Capital Gains Tax (CGT), including justifications for relief codes. Must not be empty or contain only whitespace.",
+                                "example": "Additional information relating to the disposal of an asset and the justification for the relief code applied.",
+                                "pattern": "^[A-Za-z0-9 &'\"()*,\\-./@\u00a3]{1,20480}$"
                               }
                             },
                             "required": [
@@ -8895,6 +8902,7 @@
                             "gainsFromQahcBeforeLosses": 99999999999.99,
                             "lossesFromQahc": 99999999999.99
                           },
+                          "supplementaryInformation": "Additional information relating to the disposal of an asset and the justification for the relief code applied.",
                           "unlistedShares": [
                             {
                               "acquisitionDate": "2026-04-10",
@@ -9790,7 +9798,7 @@
                               "properties": {
                                 "adjustmentAmount": {
                                   "type": "number",
-                                  "description": "The amount of included adjustments to increase the Capital Gains Tax payable. [Test Only] Negative values are not supported in production.\n\nThe value must be between -99999999999.99 and 99999999999.99 up to 2 decimal places.",
+                                  "description": "The amount of included adjustments to increase the Capital Gains Tax payable.\n\nThe value must be between -99999999999.99 and 99999999999.99 up to 2 decimal places.",
                                   "example": 1999.99,
                                   "multipleOf": 0.01,
                                   "minimum": -99999999999.99,
@@ -9824,7 +9832,7 @@
                         },
                         {
                           "$schema": "http://json-schema.org/draft-04/schema#",
-                          "title": "TY 2026-27 onwards [Test Only]",
+                          "title": "TY 2026-27 onwards ",
                           "type": "object",
                           "properties": {
                             "cryptoassets": {
@@ -10489,6 +10497,12 @@
                                   "maximum": 99999999999.99
                                 }
                               }
+                            },
+                            "supplementaryInformation": {
+                              "type": "string",
+                              "description": "[Test only] Additional information relating to Capital Gains Tax (CGT), including justifications for relief codes. Must not be empty or contain only whitespace.",
+                              "example": "Additional information relating to the disposal of an asset and the justification for the relief code applied.",
+                              "pattern": "^[A-Za-z0-9 &'\"()*,\\-./@\u00a3]{1,20480}$"
                             }
                           }
                         }
@@ -10563,6 +10577,13 @@
                           "value": {
                             "code": "FORMAT_NINO",
                             "message": "The provided NINO is invalid"
+                          }
+                        },
+                        "FORMAT_SUPPLEMENTARY_INFORMATION": {
+                          "description": "The format of the supplied supplementaryInformation is not valid.",
+                          "value": {
+                            "code": "FORMAT_SUPPLEMENTARY_INFORMATION",
+                            "message": "The provided supplementaryInformation is invalid"
                           }
                         },
                         "FORMAT_TAX_YEAR": {
@@ -12053,7 +12074,7 @@
                           },
                           {
                             "$schema": "http://json-schema.org/draft-04/schema#",
-                            "title": "TY 2026-27 onwards [Test Only]",
+                            "title": "TY 2026-27 onwards ",
                             "type": "object",
                             "properties": {
                               "customerAddedDisposals": {
@@ -13194,7 +13215,7 @@
                         },
                         {
                           "$schema": "http://json-schema.org/draft-04/schema#",
-                          "title": "TY 2026-27 onwards [Test Only]",
+                          "title": "TY 2026-27 onwards ",
                           "type": "object",
                           "properties": {
                             "disposals": {

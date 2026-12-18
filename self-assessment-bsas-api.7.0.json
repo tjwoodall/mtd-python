@@ -3464,7 +3464,6 @@
                                 "balancingCharge": 0.12,
                                 "privateUseAdjustment": 0.12
                               },
-                              "adjustedLoss": 0.12,
                               "adjustedProfit": 0.12,
                               "countryLevelDetail": [
                                 {
@@ -3472,7 +3471,6 @@
                                     "balancingCharge": 0.12,
                                     "privateUseAdjustment": 0.12
                                   },
-                                  "adjustedLoss": 0.12,
                                   "adjustedProfit": 0.12,
                                   "countryCode": "CYM",
                                   "deductions": {
@@ -3505,8 +3503,6 @@
                                         "balancingCharge": 0.2,
                                         "privateUseAdjustment": 0.19
                                       },
-                                      "adjustedIncomeTaxLoss": 1.13,
-                                      "adjustedLoss": 0.12,
                                       "adjustedProfit": 0.12,
                                       "deductions": {
                                         "annualInvestmentAllowance": 0.22,
@@ -3532,7 +3528,6 @@
                                         "premiumsOfLeaseGrant": 0.03,
                                         "totalRentsReceived": 0.02
                                       },
-                                      "netLoss": 0.04,
                                       "netProfit": 0.03,
                                       "propertyId": "717f3a7a-db8e-11e9-8a34-2a2ae2dbcce4",
                                       "taxableProfit": 1.12,
@@ -3584,7 +3579,6 @@
                                 "balancingCharge": 0.12,
                                 "privateUseAdjustment": 0.12
                               },
-                              "adjustedLoss": 0.12,
                               "adjustedProfit": 0.12,
                               "countryLevelDetail": [
                                 {
@@ -3592,7 +3586,6 @@
                                     "balancingCharge": 0.12,
                                     "privateUseAdjustment": 0.12
                                   },
-                                  "adjustedLoss": 0.12,
                                   "adjustedProfit": 0.12,
                                   "countryCode": "CYM",
                                   "deductions": {
@@ -3623,8 +3616,6 @@
                                         "balancingCharge": 0.2,
                                         "privateUseAdjustment": 0.19
                                       },
-                                      "adjustedIncomeTaxLoss": 1.13,
-                                      "adjustedLoss": 0.12,
                                       "adjustedProfit": 0.12,
                                       "deductions": {
                                         "annualInvestmentAllowance": 0.22,
@@ -3650,7 +3641,6 @@
                                         "premiumsOfLeaseGrant": 0.03,
                                         "totalRentsReceived": 0.02
                                       },
-                                      "netLoss": 0.04,
                                       "netProfit": 0.03,
                                       "propertyId": "717f3a7a-db8e-11e9-8a34-2a2ae2dbcce4",
                                       "taxableProfit": 1.12,
@@ -3746,7 +3736,6 @@
                                 "balancingCharge": 0.12,
                                 "privateUseAdjustment": 0.12
                               },
-                              "adjustedLoss": 0.12,
                               "adjustedProfit": 0.12,
                               "deductions": {
                                 "annualInvestmentAllowance": 0.12,
@@ -3772,7 +3761,6 @@
                                 "balancingCharge": 0.12,
                                 "privateUseAdjustment": 0.12
                               },
-                              "adjustedLoss": 0.12,
                               "adjustedProfit": 0.12,
                               "deductions": {
                                 "annualInvestmentAllowance": 0.12,
@@ -3835,7 +3823,6 @@
                               "additions": {
                                 "balancingCharge": 0.12
                               },
-                              "adjustedLoss": 0.12,
                               "adjustedProfit": 0.12,
                               "deductions": {
                                 "propertyAllowance": 0.12
@@ -3864,7 +3851,6 @@
                               "additions": {
                                 "balancingCharge": 0.12
                               },
-                              "adjustedLoss": 0.12,
                               "adjustedProfit": 0.12,
                               "deductions": {
                                 "propertyAllowance": 0.12
@@ -3922,7 +3908,6 @@
                                 "balancingCharge": 0.12,
                                 "privateUseAdjustment": 0.12
                               },
-                              "adjustedLoss": 0.12,
                               "adjustedProfit": 0.12,
                               "countryLevelDetail": [
                                 {
@@ -3930,7 +3915,6 @@
                                     "balancingCharge": 0.12,
                                     "privateUseAdjustment": 0.12
                                   },
-                                  "adjustedLoss": 0.12,
                                   "adjustedProfit": 0.12,
                                   "countryCode": "CYM",
                                   "deductions": {
@@ -3958,8 +3942,6 @@
                                         "balancingCharge": 0.2,
                                         "privateUseAdjustment": 0.19
                                       },
-                                      "adjustedIncomeTaxLoss": 1.13,
-                                      "adjustedLoss": 0.12,
                                       "adjustedProfit": 0.12,
                                       "deductions": {
                                         "propertyAllowance": 0.25
@@ -3979,7 +3961,6 @@
                                         "premiumsOfLeaseGrant": 0.03,
                                         "totalRentsReceived": 0.02
                                       },
-                                      "netLoss": 0.04,
                                       "netProfit": 0.03,
                                       "propertyId": "717f3a7a-db8e-11e9-8a34-2a2ae2dbcce4",
                                       "taxableProfit": 1.12,
@@ -4026,7 +4007,6 @@
                                 "balancingCharge": 0.12,
                                 "privateUseAdjustment": 0.12
                               },
-                              "adjustedLoss": 0.12,
                               "adjustedProfit": 0.12,
                               "countryLevelDetail": [
                                 {
@@ -4034,7 +4014,6 @@
                                     "balancingCharge": 0.12,
                                     "privateUseAdjustment": 0.12
                                   },
-                                  "adjustedLoss": 0.12,
                                   "adjustedProfit": 0.12,
                                   "countryCode": "CYM",
                                   "deductions": {
@@ -4062,8 +4041,6 @@
                                         "balancingCharge": 0.2,
                                         "privateUseAdjustment": 0.19
                                       },
-                                      "adjustedIncomeTaxLoss": 1.13,
-                                      "adjustedLoss": 0.12,
                                       "adjustedProfit": 0.12,
                                       "deductions": {
                                         "propertyAllowance": 0.25
@@ -4083,7 +4060,6 @@
                                         "premiumsOfLeaseGrant": 0.03,
                                         "totalRentsReceived": 0.02
                                       },
-                                      "netLoss": 0.04,
                                       "netProfit": 0.03,
                                       "propertyId": "717f3a7a-db8e-11e9-8a34-2a2ae2dbcce4",
                                       "taxableProfit": 1.12,

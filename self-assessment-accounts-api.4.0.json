@@ -610,7 +610,7 @@
                                   ]
                                 },
                                 "chargeClassification": {
-                                  "description": "[Test only] Helps distinguish documents across different amendment types when similar main transactions are used.\n\nLimited to one of the following possible values:\n\n\"enquiry-amendment\" - Charge resulting from a Revenue Amendment made as part of an enquiry.\n\n\"auto-correction\" - Charge resulting from an automatic correction.\n\n\"manual-correction\" - Charge resulting from a manual correction.\n\n\"customer-rejection-of-a-correction\" - Charge resulting from the customer's rejection of a correction.\n\n\"automatic-financial-adjustment\" -  Charge resulting from an automatic financial adjustment.",
+                                  "description": "[Test only] Helps distinguish documents across different amendment types when similar main transactions are used.\n\nLimited to one of the following possible values:\n\n* **enquiry-amendment** - Charge resulting from a Revenue Amendment made as part of an enquiry.\n\n* **auto-correction** - Charge resulting from an automatic correction.\n\n* **manual-correction** - Charge resulting from a manual correction.\n\n* **customer-rejection-of-a-correction** - Charge resulting from the customer's rejection of a correction.\n\n* **automatic-financial-adjustment** -  Charge resulting from an automatic financial adjustment.",
                                   "type": "string",
                                   "enum": [
                                     "enquiry-amendment",
@@ -1868,7 +1868,7 @@
                                   "example": "POA1, Balancing charge"
                                 },
                                 "chargeClassification": {
-                                  "description": "[Test only] Helps distinguish documents across different amendment types when similar main transactions are used.\n\nLimited to one of the following possible values:\n\n\"enquiry-amendment\" - Charge resulting from a Revenue Amendment made as part of an enquiry.\n\n\"auto-correction\" - Charge resulting from an automatic correction.\n\n\"manual-correction\" - Charge resulting from a manual correction.\n\n\"customer-rejection-of-a-correction\" - Charge resulting from the customer's rejection of a correction.\n\n\"automatic-financial-adjustment\" -  Charge resulting from an automatic financial adjustment.",
+                                  "description": "[Test only] Helps distinguish documents across different amendment types when similar main transactions are used.\n\nLimited to one of the following possible values:\n\n* **enquiry-amendment** - Charge resulting from a Revenue Amendment made as part of an enquiry.\n\n* **auto-correction** - Charge resulting from an automatic correction.\n\n* **manual-correction** - Charge resulting from a manual correction.\n\n* **customer-rejection-of-a-correction** - Charge resulting from the customer's rejection of a correction.\n\n* **automatic-financial-adjustment** -  Charge resulting from an automatic financial adjustment.",
                                   "type": "string",
                                   "enum": [
                                     "enquiry-amendment",
@@ -2540,7 +2540,7 @@
                                   "example": "POA1, Balancing charge"
                                 },
                                 "chargeClassification": {
-                                  "description": "[Test only] Helps distinguish documents across different amendment types when similar main transactions are used.\n\nLimited to one of the following possible values:\n\n\"enquiry-amendment\" - Charge resulting from a Revenue Amendment made as part of an enquiry.\n\n\"auto-correction\" - Charge resulting from an automatic correction.\n\n\"manual-correction\" - Charge resulting from a manual correction.\n\n\"customer-rejection-of-a-correction\" - Charge resulting from the customer's rejection of a correction.\n\n\"automatic-financial-adjustment\" -  Charge resulting from an automatic financial adjustment.",
+                                  "description": "[Test only] Helps distinguish documents across different amendment types when similar main transactions are used.\n\nLimited to one of the following possible values:\n\n* **enquiry-amendment** - Charge resulting from a Revenue Amendment made as part of an enquiry.\n\n* **auto-correction** - Charge resulting from an automatic correction.\n\n* **manual-correction** - Charge resulting from a manual correction.\n\n* **customer-rejection-of-a-correction** - Charge resulting from the customer's rejection of a correction.\n\n* **automatic-financial-adjustment** -  Charge resulting from an automatic financial adjustment.",
                                   "type": "string",
                                   "enum": [
                                     "enquiry-amendment",
@@ -3212,7 +3212,7 @@
                                   "example": "POA1, Balancing charge"
                                 },
                                 "chargeClassification": {
-                                  "description": "[Test only] Helps distinguish documents across different amendment types when similar main transactions are used.\n\nLimited to one of the following possible values:\n\n\"enquiry-amendment\" - Charge resulting from a Revenue Amendment made as part of an enquiry.\n\n\"auto-correction\" - Charge resulting from an automatic correction.\n\n\"manual-correction\" - Charge resulting from a manual correction.\n\n\"customer-rejection-of-a-correction\" - Charge resulting from the customer's rejection of a correction.\n\n\"automatic-financial-adjustment\" -  Charge resulting from an automatic financial adjustment.",
+                                  "description": "[Test only] Helps distinguish documents across different amendment types when similar main transactions are used.\n\nLimited to one of the following possible values:\n\n* **enquiry-amendment** - Charge resulting from a Revenue Amendment made as part of an enquiry.\n\n* **auto-correction** - Charge resulting from an automatic correction.\n\n* **manual-correction** - Charge resulting from a manual correction.\n\n* **customer-rejection-of-a-correction** - Charge resulting from the customer's rejection of a correction.\n\n* **automatic-financial-adjustment** -  Charge resulting from an automatic financial adjustment.",
                                   "type": "string",
                                   "enum": [
                                     "enquiry-amendment",

@@ -4901,6 +4901,13 @@
                             "message": "The provided NINO is invalid"
                           }
                         },
+                        "FORMAT_SUPPLEMENTARY_INFORMATION": {
+                          "description": "The format of the supplied supplementaryInformation is not valid.",
+                          "value": {
+                            "code": "FORMAT_SUPPLEMENTARY_INFORMATION",
+                            "message": "The provided supplementaryInformation is invalid"
+                          }
+                        },
                         "FORMAT_TAX_YEAR": {
                           "description": "The format of the supplied tax year field is not valid.",
                           "value": {
