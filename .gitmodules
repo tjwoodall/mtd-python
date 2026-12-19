@@ -241,3 +241,6 @@
 [submodule "software-test-api"]
 	path = software-test-api
 	url = https://github.com/tjwoodall/software-test-api.git
+[submodule "supplementary-information-api"]
+	path = supplementary-information-api
+	url = https://github.com/tjwoodall/supplementary-information-api.git
