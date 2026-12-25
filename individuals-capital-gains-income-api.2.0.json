@@ -88,6 +88,30 @@
                 "204": {
                   "description": "No Content",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -166,6 +190,30 @@
                   },
                   "description": "Bad request",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -209,6 +257,30 @@
                   },
                   "description": "Forbidden",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -252,6 +324,30 @@
                   },
                   "description": "Not Found",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -295,6 +391,30 @@
                   },
                   "description": "Unprocessable Entity",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -869,6 +989,30 @@
                   },
                   "description": "Success",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -947,6 +1091,30 @@
                   },
                   "description": "Bad request",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -990,6 +1158,30 @@
                   },
                   "description": "Forbidden",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -1033,6 +1225,30 @@
                   },
                   "description": "Not Found",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -1076,6 +1292,30 @@
                   },
                   "description": "Unprocessable Entity",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -1656,6 +1896,30 @@
                 "200": {
                   "description": "Success",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -1811,6 +2075,30 @@
                   },
                   "description": "Bad request",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -1854,6 +2142,30 @@
                   },
                   "description": "Forbidden",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -1897,6 +2209,30 @@
                   },
                   "description": "Unprocessable Entity",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -2227,6 +2563,30 @@
                 "204": {
                   "description": "No Content",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -2305,6 +2665,30 @@
                   },
                   "description": "Bad request",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -2348,6 +2732,30 @@
                   },
                   "description": "Forbidden",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -2391,6 +2799,30 @@
                   },
                   "description": "Not Found",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -2434,6 +2866,30 @@
                   },
                   "description": "Unprocessable Entity",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -3213,6 +3669,30 @@
                   },
                   "description": "Success",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -3298,6 +3778,30 @@
                   },
                   "description": "Bad request",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -3341,6 +3845,30 @@
                   },
                   "description": "Forbidden",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -3384,6 +3912,30 @@
                   },
                   "description": "Not Found",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -3427,6 +3979,30 @@
                   },
                   "description": "Unprocessable Entity",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -3887,6 +4463,30 @@
                 "200": {
                   "description": "Success",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -4021,6 +4621,30 @@
                   },
                   "description": "Bad request",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -4064,6 +4688,30 @@
                   },
                   "description": "Forbidden",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -4107,6 +4755,30 @@
                   },
                   "description": "Unprocessable Entity",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -4437,6 +5109,30 @@
                 "204": {
                   "description": "No Content",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -4515,6 +5211,30 @@
                   },
                   "description": "Bad request",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -4558,6 +5278,30 @@
                   },
                   "description": "Forbidden",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -4601,6 +5345,30 @@
                   },
                   "description": "Not Found",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -4644,6 +5412,30 @@
                   },
                   "description": "Unprocessable Entity",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -5134,6 +5926,30 @@
                 "200": {
                   "description": "Success",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -5275,6 +6091,30 @@
                   },
                   "description": "Bad request",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -5318,6 +6158,30 @@
                   },
                   "description": "Forbidden",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -5368,6 +6232,30 @@
                   },
                   "description": "Not Found",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
@@ -5411,6 +6299,30 @@
                   },
                   "description": "Unprocessable Entity",
                   "headers": {
+                    "Deprecation": {
+                      "description": "The deprecation date/time for this endpoint.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 01 Jan 2023 23:59:59 GMT"
+                      }
+                    },
+                    "Link": {
+                      "description": "URL of the documentation for the API.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-capital-gains-income-api"
+                      }
+                    },
+                    "Sunset": {
+                      "description": "The earliest date/time this endpoint will become unavailable after deprecation.\n",
+                      "required": false,
+                      "schema": {
+                        "type": "string",
+                        "example": "Sun, 02 Jul 2023 23:59:59 GMT"
+                      }
+                    },
                     "X-CorrelationId": {
                       "description": "Unique ID for operation tracking\nString, 36 characters.\n",
                       "required": true,
